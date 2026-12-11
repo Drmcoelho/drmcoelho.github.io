@@ -1,0 +1,1517 @@
+[
+  {
+    "repo": "Respira",
+    "file": "mvp1-interativo.html",
+    "images": [
+      217,
+      237,
+      236
+    ],
+    "note": "A contração diafragmática cria o gradiente que move o ar. Compare a carga resistiva com a deformação elástica.",
+    "title": "Respira · Como o Ar Entra e Sai (MVP 1 · interativo)",
+    "id": "Respira/mvp1-interativo.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "mvp2-interativo.html",
+    "images": [
+      242,
+      243,
+      244
+    ],
+    "note": "Separe pressão parcial, saturação e conteúdo de oxigênio. O deslocamento da curva modifica a afinidade e a descarga tecidual.",
+    "title": "Respira · A Curva Viva da Hemoglobina (MVP 2 · interativo)",
+    "id": "Respira/mvp2-interativo.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "mvp3-interativo.html",
+    "images": [
+      239,
+      248,
+      247
+    ],
+    "note": "Compare ventilação e perfusão regionais antes de interpretar a hipoxemia. Shunt e espaço morto representam extremos diferentes.",
+    "title": "Respira · Onde o Ar e o Sangue se Encontram (MVP 3 · interativo)",
+    "id": "Respira/mvp3-interativo.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "mvp4-interativo.html",
+    "images": [
+      311,
+      314,
+      315
+    ],
+    "note": "Leia primeiro o distúrbio primário, depois a compensação esperada e o ânion gap. A fórmula de Winter se aplica à acidose metabólica.",
+    "title": "Respira · A Gasometria como Narrativa (MVP 4 · interativo)",
+    "id": "Respira/mvp4-interativo.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "mvp5-interativo.html",
+    "images": [
+      215,
+      227,
+      238
+    ],
+    "note": "Localize a interface ar-líquido e a camada de surfactante para explicar tensão superficial, estabilidade alveolar e recrutamento.",
+    "title": "Respira · A Arquitetura que Respira",
+    "id": "Respira/mvp5-interativo.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "mvp6.html",
+    "images": [
+      294,
+      291,
+      297
+    ],
+    "note": "Compare lesão alveolar, obstrução das vias aéreas e compressão pleural. Mecanismos diferentes podem produzir dispneia e hipoxemia.",
+    "title": "Respira · As Grandes Síndromes (Módulo 6 · interativo)",
+    "id": "Respira/mvp6.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "mvp7.html",
+    "images": [
+      292,
+      333,
+      237
+    ],
+    "note": "Relacione a intervenção ao mecanismo que ela modifica. Broncoespasmo e inundação alveolar não representam a mesma carga fisiológica.",
+    "title": "Respira · A Terapêutica — as forças (Módulo 7 · interativo)",
+    "id": "Respira/mvp7.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "mvp8.html",
+    "images": [
+      258,
+      278,
+      255
+    ],
+    "note": "Diferencie a interface da pressão oferecida. Alto fluxo, pressão contínua e suporte bilevel têm efeitos distintos sobre ventilação e oxigenação.",
+    "title": "Respira · Oxigênio e Suporte Não Invasivo (Módulo 8 · interativo)",
+    "id": "Respira/mvp8.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "mvp9.html",
+    "images": [
+      71,
+      72,
+      266
+    ],
+    "note": "Compare a variável controlada em VCV e PCV. A pausa sem fluxo permite separar o componente resistivo da pressão de platô.",
+    "title": "Respira · Ventilação Mecânica — fundamentos (Módulo 9 · interativo)",
+    "id": "Respira/mvp9.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "mvp10.html",
+    "images": [
+      270,
+      294,
+      273
+    ],
+    "note": "Conecte pressão de distensão, heterogeneidade pulmonar e participação do paciente. A figura estática complementa os cenários do módulo.",
+    "title": "Respira · Ventilação Protetora e Desmame (Módulo 10 · interativo)",
+    "id": "Respira/mvp10.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila0.html",
+    "images": [
+      71,
+      72,
+      269
+    ],
+    "note": "Identifique variável controlada, forma do fluxo e critério de ciclagem. O modo descreve um contrato mecânico.",
+    "title": "Ventila · 00 · A gramática da máquina",
+    "id": "Respira/ventila0.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila1.html",
+    "images": [
+      294,
+      292,
+      439
+    ],
+    "note": "Identifique a falha que exige suporte e diferencie carga respiratória de troca gasosa.",
+    "title": "Ventila · 01 · Por que este paciente está no ventilador?",
+    "id": "Respira/ventila1.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila2.html",
+    "images": [
+      252,
+      253,
+      259
+    ],
+    "note": "Siga o trajeto do gás da máquina ao paciente e localize os componentes que acrescentam resistência ou espaço morto.",
+    "title": "Ventila · 02 · Máquina, circuito, tubo, paciente",
+    "id": "Respira/ventila2.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila3.html",
+    "images": [
+      261,
+      262,
+      263
+    ],
+    "note": "Alinhe pressão, fluxo e volume no tempo. A mesma fase respiratória deve ser reconhecida nas três curvas.",
+    "title": "Ventila · 03 · Curvas I — pressão, fluxo e volume",
+    "id": "Respira/ventila3.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila4.html",
+    "images": [
+      264,
+      265
+    ],
+    "note": "Observe a inclinação do loop pressão-volume e a concavidade expiratória do loop fluxo-volume. São esquemas qualitativos.",
+    "title": "Ventila · 04 · Curvas II — os loops",
+    "id": "Respira/ventila4.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila5.html",
+    "images": [
+      71,
+      471,
+      266
+    ],
+    "note": "No VCV, o volume é controlado e a pressão depende da resistência, complacência e fluxo.",
+    "title": "Ventila · 05 · VCV por dentro",
+    "id": "Respira/ventila5.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila6.html",
+    "images": [
+      72,
+      472,
+      261
+    ],
+    "note": "No PCV, pressão e tempo são definidos. O volume entregue depende da mecânica e do tempo disponível.",
+    "title": "Ventila · 06 · PCV por dentro",
+    "id": "Respira/ventila6.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila7.html",
+    "images": [
+      75,
+      475
+    ],
+    "note": "A adaptação entre ciclos busca um volume-alvo por meio de ajustes na pressão. Observe o que o controlador mede.",
+    "title": "Ventila · 07 · Híbridos (PRVC) por dentro",
+    "id": "Respira/ventila7.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila8.html",
+    "images": [
+      73,
+      77,
+      74
+    ],
+    "note": "Compare respiração assistida, pressão contínua e ciclos mandatórios intercalados com espontâneos.",
+    "title": "Ventila · 08 · Espontâneos (PSV/CPAP/SIMV) por dentro",
+    "id": "Respira/ventila8.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila9.html",
+    "images": [
+      281,
+      282,
+      283
+    ],
+    "note": "Compare a relação temporal entre esforço e insuflação. Identifique qual sinal começa primeiro.",
+    "title": "Ventila · 09 · Assincronias — quando o dueto vira briga",
+    "id": "Respira/ventila9.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila10.html",
+    "images": [
+      145,
+      146,
+      149
+    ],
+    "note": "Separe sedação, analgesia e bloqueio neuromuscular pelos receptores e efeitos representados. Paralisia não demonstra ausência de sofrimento.",
+    "title": "Ventila · 10 · Sedação e bloqueio neuromuscular",
+    "id": "Respira/ventila10.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila11.html",
+    "images": [
+      294,
+      291,
+      297
+    ],
+    "note": "Contraste os mecanismos restritivo, obstrutivo e extrapulmonar antes de comparar os fenótipos do laboratório.",
+    "title": "Ventila · 11 · Fenótipos → plano",
+    "id": "Respira/ventila11.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila12.html",
+    "images": [
+      217,
+      273,
+      439
+    ],
+    "note": "O suporte reduzido devolve trabalho ao paciente. Relacione a bomba muscular, a assistência e os sinais de esforço.",
+    "title": "Ventila · 12 · Desmame, extubação e falha — os dois portões",
+    "id": "Respira/ventila12.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila13.html",
+    "images": [
+      254,
+      253,
+      259
+    ],
+    "note": "Identifique cânula, cuff e interfaces do circuito. A anatomia da via aérea e a umidificação fazem parte da carga mecânica.",
+    "title": "Ventila · 13 · Traqueostomia — a via aérea como plataforma de desmame",
+    "id": "Respira/ventila13.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila14.html",
+    "images": [
+      248,
+      435,
+      267
+    ],
+    "note": "Relacione regiões sem ventilação, recrutamento e aprisionamento ao comportamento do pulmão simulado.",
+    "title": "Ventila · 14 · Aplicação — o pulmão na tela",
+    "id": "Respira/ventila14.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila15.html",
+    "images": [
+      71,
+      72,
+      73
+    ],
+    "note": "Compare VCV, PCV e PSV sem confundir a variável controlada com a forma final das curvas.",
+    "title": "Ventila · 15 · Tutor Visual — PSV · VCV · PCV",
+    "id": "Respira/ventila15.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila16.html",
+    "images": [
+      261,
+      269,
+      270
+    ],
+    "note": "Use as curvas como referência ao responder ao tutor. Identifique fase, ciclagem e pressão de distensão.",
+    "title": "Ventila 16 · Tutor adaptativo de sessão",
+    "id": "Respira/ventila16.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila17.html",
+    "images": [
+      294,
+      227,
+      270
+    ],
+    "note": "Relacione a lesão alveolar e o surfactante à heterogeneidade da SDRA. A pressão de distensão resume apenas parte da mecânica.",
+    "title": "Ventila 17 · SDRA: recrutabilidade antes da PEEP",
+    "id": "Respira/ventila17.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila18.html",
+    "images": [
+      291,
+      292,
+      289
+    ],
+    "note": "Identifique obstrução, limitação expiratória e fluxo que não retorna à linha de base antes do ciclo seguinte.",
+    "title": "Ventila 18 · Obstrutivo grave: dar tempo para sair",
+    "id": "Respira/ventila18.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila19.html",
+    "images": [
+      433,
+      30,
+      337
+    ],
+    "note": "Observe como pressões intratorácicas e resistência vascular pulmonar conectam ventilação e ventrículo direito.",
+    "title": "Ventila 19 · Coração-pulmão: o ventrículo direito no ventilador",
+    "id": "Respira/ventila19.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila20.html",
+    "images": [
+      369,
+      245,
+      449
+    ],
+    "note": "Conecte controle ventilatório, CO2 e reserva intracraniana. A prancha não substitui a avaliação da interação entre essas variáveis.",
+    "title": "Ventila 20 · Neuroventilação: CO2 também é hemodinâmica",
+    "id": "Respira/ventila20.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila21.html",
+    "images": [
+      294,
+      248,
+      239
+    ],
+    "note": "A distribuição da ventilação e da perfusão explica parte do efeito da posição. Estas figuras fornecem a base fisiológica, sem representar a manobra de prona.",
+    "title": "Ventila 21 · Prona e resgate: redistribuir antes de escalar",
+    "id": "Respira/ventila21.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila22.html",
+    "images": [
+      76,
+      276,
+      267
+    ],
+    "note": "Identifique os patamares de pressão e os períodos de liberação, relacionando-os ao esvaziamento pulmonar.",
+    "title": "Ventila 22 · APRV e tempo inspiratório: abrir sem aprisionar",
+    "id": "Respira/ventila22.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila23.html",
+    "images": [
+      228,
+      242,
+      130
+    ],
+    "note": "Separe a transferência de gases da entrega sistêmica de oxigênio. Estas pranchas mostram os fundamentos, sem representar um circuito de ECMO.",
+    "title": "Ventila 23 · ECMO e ECCO2R: quando a máquina compra proteção",
+    "id": "Respira/ventila23.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila24.html",
+    "images": [
+      218,
+      35,
+      304
+    ],
+    "note": "Diferencie pressão aplicada ao sistema respiratório e pressão que distende o pulmão. A caixa torácica altera essa relação.",
+    "title": "Ventila 24 · Obesidade, gestação e abdome: a parede também pesa",
+    "id": "Respira/ventila24.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila25.html",
+    "images": [
+      246,
+      227,
+      217
+    ],
+    "note": "Relacione maturação pulmonar, surfactante e função diafragmática. As proporções dos esquemas não representam medidas pediátricas.",
+    "title": "Ventila 25 · Pediatria e neonatologia: pulmão pequeno, tempo curto",
+    "id": "Respira/ventila25.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila26.html",
+    "images": [
+      252,
+      259,
+      260
+    ],
+    "note": "Siga as conexões e o condicionamento do gás para revisar a continuidade do suporte fora do ambiente habitual.",
+    "title": "Ventila 26 · Fora da UTI: transporte, falhas e contingência",
+    "id": "Respira/ventila26.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila27.html",
+    "images": [
+      293,
+      236,
+      228
+    ],
+    "note": "Relacione espessamento intersticial, perda de complacência e barreira de difusão ao pulmão restritivo.",
+    "title": "Ventila 27 · Pulmão restritivo: ventilar pulmão pequeno e duro",
+    "id": "Respira/ventila27.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila28.html",
+    "images": [
+      291,
+      293,
+      267
+    ],
+    "note": "Compare simultaneamente limitação ao fluxo, rigidez pulmonar e esvaziamento incompleto.",
+    "title": "Ventila 28 · Pulmão misto: quando o ar não entra, não sai e ainda não cabe",
+    "id": "Respira/ventila28.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "ventila29.html",
+    "images": [
+      293,
+      291,
+      298
+    ],
+    "note": "Observe padrões de lesão e repercussões funcionais. A imagem não identifica, por si só, a exposição ocupacional que causou a doença.",
+    "title": "Ventila 29 · Ocupacional na UTI: o pulmão que já veio ferido do trabalho",
+    "id": "Respira/ventila29.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra0.html",
+    "images": [
+      160,
+      559
+    ],
+    "note": "Relacione água, eletrólitos, entradas e saídas. O balanço corporal não informa sozinho o volume circulante efetivo.",
+    "title": "FILTRA · M0 — Compartimentos do líquido corporal",
+    "id": "Filtra/filtra0.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra1.html",
+    "images": [
+      151,
+      352
+    ],
+    "note": "Localize o corpúsculo renal e separe pressão de filtração do coeficiente Kf.",
+    "title": "FILTRA · M1 — O néfron / forças de Starling glomerulares",
+    "id": "Filtra/filtra1.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra2.html",
+    "images": [
+      351,
+      324
+    ],
+    "note": "Conecte a pressão de perfusão à autorregulação miogênica e ao feedback tubuloglomerular.",
+    "title": "FILTRA · M2 — Hemodinâmica renal — o rim e os 20% do DC",
+    "id": "Filtra/filtra2.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra3.html",
+    "images": [
+      152,
+      352
+    ],
+    "note": "Percorra a barreira glomerular e identifique os componentes que determinam a permeabilidade e a filtração.",
+    "title": "FILTRA · M3 — O glomérulo: barreira de filtração, Kf, proteinúria",
+    "id": "Filtra/filtra3.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra4.html",
+    "images": [
+      151,
+      352
+    ],
+    "note": "O esquema localiza a filtração no néfron. Compare a função representada com a medida de clearance discutida no módulo.",
+    "title": "FILTRA · M4 — Clearance: medir a função e por que a creatinina mente",
+    "id": "Filtra/filtra4.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra5.html",
+    "images": [
+      153,
+      151
+    ],
+    "note": "Localize o túbulo proximal e as substâncias reabsorvidas. A prancha é uma referência anatômica, sem detalhar todos os transportadores.",
+    "title": "FILTRA · M5 — TCP: SGLT2, anidrase carbônica, manitol",
+    "id": "Filtra/filtra5.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra6.html",
+    "images": [
+      154,
+      151
+    ],
+    "note": "Compare os segmentos descendente e ascendente da alça para acompanhar a organização do gradiente medular.",
+    "title": "FILTRA · M6 — Alça de Henle: NKCC2, contracorrente, diuréticos de alça",
+    "id": "Filtra/filtra6.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra7.html",
+    "images": [
+      155,
+      151
+    ],
+    "note": "Identifique a posição do túbulo distal e compare seu papel com os segmentos anteriores do néfron.",
+    "title": "FILTRA · M7 — TCD: NCC, manejo de Ca, tiazídicos",
+    "id": "Filtra/filtra7.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra8.html",
+    "images": [
+      156,
+      355
+    ],
+    "note": "Localize o ajuste final de água e eletrólitos. A prancha de disnatremias ilustra o efeito osmótico sobre o volume celular.",
+    "title": "FILTRA · M8 — Ducto coletor: ENaC/aldosterona, ADH; poupadores de K e vaptanos",
+    "id": "Filtra/filtra8.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra9.html",
+    "images": [
+      559,
+      324
+    ],
+    "note": "Compare saldo hídrico corporal e perfusão orgânica. Uma alteração de peso não especifica a distribuição intravascular da água.",
+    "title": "FILTRA · M9 — Sódio e volume: o volume circulante efetivo",
+    "id": "Filtra/filtra9.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra10.html",
+    "images": [
+      355,
+      156
+    ],
+    "note": "Compare entrada e saída de água das células e relacione o ducto coletor ao controle renal da água livre.",
+    "title": "FILTRA · M10 — Água livre e o sódio: disnatremias são distúrbios de água",
+    "id": "Filtra/filtra10.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra11.html",
+    "images": [
+      138,
+      160
+    ],
+    "note": "Observe a ligação entre potássio e atividade elétrica. O desenho do ECG é esquemático e não prevê uma sequência obrigatória.",
+    "title": "FILTRA · M11 — Potássio: o gradiente, o estoque e o eletrólito que mata",
+    "id": "Filtra/filtra11.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra12.html",
+    "images": [
+      160,
+      151
+    ],
+    "note": "O mapa situa cálcio e magnésio no meio interno. É uma visão geral, sem representar todo o eixo fósforo-PTH-vitamina D.",
+    "title": "FILTRA · M12 — Cálcio, fósforo e magnésio: o eixo ósseo-mineral",
+    "id": "Filtra/filtra12.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra13.html",
+    "images": [
+      356,
+      314,
+      315
+    ],
+    "note": "Relacione excreção de ácidos e regeneração de bicarbonato ao padrão gasométrico. Separe compensação esperada de distúrbio misto.",
+    "title": "FILTRA · M13 — Ácido-base renal: HCO₃, NH₄⁺, ânion gap e delta-delta",
+    "id": "Filtra/filtra13.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra14.html",
+    "images": [
+      351,
+      156
+    ],
+    "note": "Localize a mácula densa e o segmento distal. Use o laboratório para explorar as relações hormonais que o esquema não detalha.",
+    "title": "FILTRA · M14 — RAAS e o eixo endócrino renal: o rim como glândula",
+    "id": "Filtra/filtra14.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra15.html",
+    "images": [
+      151,
+      352
+    ],
+    "note": "Separe a função renal do marcador usado para estimá-la. A filtração representada não mede diretamente creatinina ou ureia.",
+    "title": "FILTRA · M15 — Ureia, creatinina, eGFR e a urina: os índices",
+    "id": "Filtra/filtra15.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra16.html",
+    "images": [
+      353,
+      351
+    ],
+    "note": "Compare causas pré-renais, intrínsecas e pós-renais com a organização funcional do néfron.",
+    "title": "FILTRA · M16 — A LRA por mecanismo: KDIGO, pré-renal / intrínseca / pós-renal",
+    "id": "Filtra/filtra16.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra17.html",
+    "images": [
+      153,
+      154,
+      156
+    ],
+    "note": "Percorra os segmentos tubulares para localizar onde os mecanismos diuréticos alteram o transporte.",
+    "title": "FILTRA · M17 — Farmacologia diurética integrada (capstone)",
+    "id": "Filtra/filtra17.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra18.html",
+    "images": [
+      351,
+      324
+    ],
+    "note": "Conecte autorregulação e pressão de perfusão à fisiologia endócrino-renal discutida no módulo.",
+    "title": "FILTRA · M18 — Anti-HTN, RAAS e eixo endócrino-renal [capstone]",
+    "id": "Filtra/filtra18.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra19.html",
+    "images": [
+      157,
+      159
+    ],
+    "note": "Diferencie transporte de solutos e movimento de água através da membrana. Difusão e ultrafiltração respondem a gradientes distintos.",
+    "title": "FILTRA · M19 — Princípios físicos do transporte (difusão, convecção, UF, adsorção)",
+    "id": "Filtra/filtra19.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra20.html",
+    "images": [
+      357,
+      157
+    ],
+    "note": "Siga o acesso e o dialisador no circuito. O trajeto do sangue deve ser distinguido do trajeto do dialisato.",
+    "title": "FILTRA · M20 — O circuito extracorpóreo: acesso, bomba, dialisador, fluxos, TMP",
+    "id": "Filtra/filtra20.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra21.html",
+    "images": [
+      357,
+      159
+    ],
+    "note": "Localize a membrana e distinga a remoção de solutos da retirada de água. O esquema não quantifica KoA nem sieving.",
+    "title": "FILTRA · M21 — A membrana e o clearance: KoA, sieving, backfiltration",
+    "id": "Filtra/filtra21.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra22.html",
+    "images": [
+      357,
+      556
+    ],
+    "note": "Relacione acesso, fluxos, tempo e ultrafiltração. O laboratório mantém os cálculos específicos da sessão.",
+    "title": "FILTRA · M22 — A sessão de HDI: gradientes, eficiência × tempo",
+    "id": "Filtra/filtra22.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra23.html",
+    "images": [
+      159,
+      559
+    ],
+    "note": "Compare a retirada extracorpórea de água com o balanço do organismo. A prancha não representa a velocidade de refilling.",
+    "title": "FILTRA · M23 — Ultrafiltração e o balanço de volume: peso seco, taxa de UF, refilling",
+    "id": "Filtra/filtra23.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra24.html",
+    "images": [
+      159,
+      125,
+      123
+    ],
+    "note": "Conecte a retirada de volume ao retorno venoso e ao débito cardíaco, mantendo separadas pressão e fluxo.",
+    "title": "FILTRA · M24 — Hipotensão intradialítica: UF > refilling, stunning miocárdico",
+    "id": "Filtra/filtra24.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra25.html",
+    "images": [
+      157,
+      556
+    ],
+    "note": "Identifique fluxos e tempo como variáveis da sessão. A adequação e a dose são quantificadas pelo modelo do módulo.",
+    "title": "FILTRA · M25 — Dose e adequação: Kt/V, URR, clearance, a prescrição",
+    "id": "Filtra/filtra25.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra26.html",
+    "images": [
+      157,
+      151
+    ],
+    "note": "Compare o circuito extracorpóreo com o organismo que contém a ureia. As imagens são contextuais, sem representar o modelo bicompartimental.",
+    "title": "FILTRA · M26 — Cinética da ureia: compartimento único × duplo e o rebote",
+    "id": "Filtra/filtra26.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra27.html",
+    "images": [
+      157,
+      159
+    ],
+    "note": "Diferencie os princípios de depuração e ultrafiltração antes de comparar modalidades contínuas. O desenho não distingue CVVH, CVVHD e CVVHDF.",
+    "title": "FILTRA · M27 — Terapias contínuas (TRRC/CRRT): CVVH × CVVHD × CVVHDF",
+    "id": "Filtra/filtra27.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra28.html",
+    "images": [
+      157,
+      159
+    ],
+    "note": "Separe a remoção de água da depuração de solutos. As relações entre efluente, diluição e dose ficam nos cálculos do módulo.",
+    "title": "FILTRA · M28 — Dose e fluidos na TRRC: efluente mL/kg/h, pré × pós-diluição",
+    "id": "Filtra/filtra28.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra29.html",
+    "images": [
+      359,
+      157
+    ],
+    "note": "Compare a localização da anticoagulação sistêmica e regional no contexto do circuito extracorpóreo.",
+    "title": "FILTRA · M29 — Anticoagulação do circuito: citrato regional × heparina",
+    "id": "Filtra/filtra29.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra30.html",
+    "images": [
+      158,
+      358
+    ],
+    "note": "Siga infusão, permanência e drenagem e identifique o peritônio como superfície de troca.",
+    "title": "FILTRA · M30 — Diálise peritoneal: o peritônio como membrana, UF osmótica e o PET",
+    "id": "Filtra/filtra30.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra31.html",
+    "images": [
+      357,
+      556
+    ],
+    "note": "Use circuito, fluxos e duração como referência ao comparar terapias intermitentes e prolongadas.",
+    "title": "FILTRA · M31 — SLED / híbridas: o meio-termo entre HDI e TRRC",
+    "id": "Filtra/filtra31.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra32.html",
+    "images": [
+      558,
+      157
+    ],
+    "note": "Separe depuração pelo organismo e remoção extracorpórea. Ligação proteica e volume de distribuição exigem os modelos do módulo.",
+    "title": "FILTRA · M32 — Depuração de drogas na diálise: PM, ligação proteica, Vd",
+    "id": "Filtra/filtra32.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra33.html",
+    "images": [
+      157,
+      558
+    ],
+    "note": "Localize a via extracorpórea de remoção. A prancha não determina quais toxinas são dialisáveis.",
+    "title": "FILTRA · M33 — Remoção de toxinas: intoxicações dialisáveis",
+    "id": "Filtra/filtra33.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra34.html",
+    "images": [
+      355,
+      157
+    ],
+    "note": "Compare movimento osmótico de água com remoção extracorpórea. A imagem das disnatremias é uma analogia osmótica, sem representar o mecanismo completo do desequilíbrio dialítico.",
+    "title": "FILTRA · M34 — Síndrome de desequilíbrio dialítico: o gradiente que machuca",
+    "id": "Filtra/filtra34.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra35.html",
+    "images": [
+      555,
+      353
+    ],
+    "note": "Relacione o mapa de indicações de substituição às falhas renais que o motivam. A imagem não define um limiar isolado de início.",
+    "title": "FILTRA · M35 — Indicações de TRS: o AEIOU como mapa de conduta",
+    "id": "Filtra/filtra35.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra36.html",
+    "images": [
+      353,
+      555
+    ],
+    "note": "Compare mecanismo, evolução e necessidade de substituição. O módulo discute o tempo e a incerteza dessa decisão.",
+    "title": "FILTRA · M36 — O momento da substituição: quando iniciar a TRS",
+    "id": "Filtra/filtra36.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra37.html",
+    "images": [
+      560,
+      159
+    ],
+    "note": "Percorra as relações entre coração, rim, congestão e perfusão antes de interpretar os efeitos da ultrafiltração.",
+    "title": "FILTRA · M37 — Síndrome cardiorrenal e a ultrafiltração",
+    "id": "Filtra/filtra37.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra38.html",
+    "images": [
+      357,
+      358,
+      159
+    ],
+    "note": "Compare membrana extracorpórea, peritônio e gradiente transmembrana para integrar as modalidades.",
+    "title": "FILTRA · M38 — Capstone integrado: modalidade e prescrição por mecanismo",
+    "id": "Filtra/filtra38.html"
+  },
+  {
+    "repo": "Filtra",
+    "file": "filtra39.html",
+    "images": [
+      151,
+      157,
+      158
+    ],
+    "note": "Revise a organização do néfron e das modalidades de substituição como síntese visual para o exame.",
+    "title": "FILTRA · M39 — Revisão global: exame de domínio · 100 questões",
+    "id": "Filtra/filtra39.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde0.html",
+    "images": [
+      130,
+      123
+    ],
+    "note": "Decomponha oferta de oxigênio em fluxo e conteúdo. A pressão não substitui nenhum desses termos.",
+    "title": "Perfunde · Módulo 0 · Matemática do transporte",
+    "id": "Choca/perfunde0.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde1.html",
+    "images": [
+      47,
+      242
+    ],
+    "note": "Observe oxigênio ligado à hemoglobina e dissolvido no plasma antes de calcular o conteúdo arterial.",
+    "title": "Perfunde · Módulo 1 · Conteúdo de O₂ (CaO₂)",
+    "id": "Choca/perfunde1.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde2.html",
+    "images": [
+      243,
+      244
+    ],
+    "note": "Relacione pressão parcial, saturação e afinidade para explicar por que a mesma saturação não implica a mesma entrega.",
+    "title": "Perfunde · Módulo 2 · A curva como entrega",
+    "id": "Choca/perfunde2.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde3.html",
+    "images": [
+      323,
+      123
+    ],
+    "note": "Decomponha débito cardíaco em frequência e volume sistólico e identifique os determinantes do volume ejetado.",
+    "title": "Perfunde · Módulo 3 · Débito cardíaco",
+    "id": "Choca/perfunde3.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde4.html",
+    "images": [
+      325,
+      125
+    ],
+    "note": "Compare o gradiente de retorno venoso com a pressão atrial direita. A interseção com a função cardíaca é explorada no instrumento.",
+    "title": "Perfunde · Módulo 4 · A interseção de Guyton",
+    "id": "Choca/perfunde4.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde5.html",
+    "images": [
+      326,
+      121
+    ],
+    "note": "Separe resposta de volume sistólico, tolerância à congestão e necessidade de aumentar a oferta.",
+    "title": "Perfunde · Módulo 5 · Guyton aplicado — responsivo ≠ tolerante",
+    "id": "Choca/perfunde5.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde6.html",
+    "images": [
+      126,
+      321
+    ],
+    "note": "Compare estiramento inicial e volume sistólico. Pressão de enchimento depende também da complacência.",
+    "title": "Perfunde · Módulo 6 · Frank-Starling",
+    "id": "Choca/perfunde6.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde7.html",
+    "images": [
+      322,
+      122
+    ],
+    "note": "Identifique a carga de ejeção e a diferença entre pressão, resistência e estresse parietal.",
+    "title": "Perfunde · Módulo 7 · Pós-carga & a alça PV",
+    "id": "Choca/perfunde7.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde8.html",
+    "images": [
+      330,
+      130
+    ],
+    "note": "Percorra a cadeia da oferta ao consumo e identifique a região de dependência da oferta.",
+    "title": "Perfunde · Módulo 8 · DO₂/VO₂ & supply-dependence",
+    "id": "Choca/perfunde8.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde9.html",
+    "images": [
+      124,
+      123,
+      127
+    ],
+    "note": "Separe fluxo e tônus vascular ao decompor a pressão arterial média.",
+    "title": "Perfunde · Módulo 9 · PAM = DC × RVS · a inversão causal",
+    "id": "Choca/perfunde9.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde10.html",
+    "images": [
+      124,
+      189
+    ],
+    "note": "Compare a medida de pressão com um sinal venoso. Nenhuma prancha isolada determina responsividade a fluidos.",
+    "title": "Perfunde · Módulo 10 · Monitorização hemodinâmica",
+    "id": "Choca/perfunde10.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde11.html",
+    "images": [
+      379,
+      188,
+      190
+    ],
+    "note": "Identifique janelas de ultrassom e trajetos de punção. Os esquemas não são imagens diagnósticas reais.",
+    "title": "Perfunde · Módulo 11 · POCUS hemodinâmico & acessos",
+    "id": "Choca/perfunde11.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde12.html",
+    "images": [
+      129,
+      393
+    ],
+    "note": "Compare a circulação macroscópica com a distribuição e as trocas na rede capilar.",
+    "title": "Perfunde · Módulo 12 · A microcirculação",
+    "id": "Choca/perfunde12.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde13.html",
+    "images": [
+      320,
+      120
+    ],
+    "note": "Separe produção e depuração do lactato e acompanhe a tendência no contexto do fluxo e do metabolismo.",
+    "title": "Perfunde · Módulo 13 · Lactato & depuração",
+    "id": "Choca/perfunde13.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde14.html",
+    "images": [
+      125,
+      121
+    ],
+    "note": "Relacione a redução de volume estressado ao gradiente de retorno e ao enchimento cardíaco.",
+    "title": "Perfunde · Módulo 14 · Choque hipovolêmico",
+    "id": "Choca/perfunde14.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde15.html",
+    "images": [
+      47,
+      125
+    ],
+    "note": "Compare perda do conteúdo transportador com perda do volume circulante. Os efeitos podem coexistir.",
+    "title": "Perfunde · Módulo 15 · Hemorrágico × não-hemorrágico",
+    "id": "Choca/perfunde15.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde16.html",
+    "images": [
+      378,
+      178
+    ],
+    "note": "Observe a coexistência de baixo débito e congestão na falência da bomba.",
+    "title": "Perfunde · Módulo 16 · Choque cardiogênico",
+    "id": "Choca/perfunde16.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde17.html",
+    "images": [
+      30,
+      337
+    ],
+    "note": "Percorra o circuito pulmonar e identifique a carga imposta ao ventrículo direito.",
+    "title": "Perfunde · Módulo 17 · O ventrículo direito",
+    "id": "Choca/perfunde17.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde18.html",
+    "images": [
+      179,
+      137,
+      95
+    ],
+    "note": "Compare a obstrução ao enchimento cardíaco, ao fluxo pulmonar e a repercussão pleural.",
+    "title": "Perfunde · Módulo 18 · Choque obstrutivo",
+    "id": "Choca/perfunde18.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde19.html",
+    "images": [
+      179,
+      137,
+      296
+    ],
+    "note": "Localize o ponto de interrupção em tamponamento, embolia pulmonar e pneumotórax.",
+    "title": "Perfunde · Módulo 19 · Tamponamento · TEP · Pneumotórax",
+    "id": "Choca/perfunde19.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde20.html",
+    "images": [
+      127,
+      327
+    ],
+    "note": "Relacione perda de tônus e redistribuição vascular ao mecanismo distributivo.",
+    "title": "Perfunde · Módulo 20 · Choque distributivo",
+    "id": "Choca/perfunde20.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde21.html",
+    "images": [
+      134,
+      329,
+      195
+    ],
+    "note": "Compare resposta inflamatória, vasoplegia e heterogeneidade microcirculatória.",
+    "title": "Perfunde · Módulo 21 · Choque séptico",
+    "id": "Choca/perfunde21.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde22.html",
+    "images": [
+      135,
+      127
+    ],
+    "note": "Na anafilaxia, observe o envolvimento simultâneo da circulação e da via aérea. A vasoplegia é uma ponte para o mecanismo neurogênico.",
+    "title": "Perfunde · Módulo 22 · Anafilático × neurogênico",
+    "id": "Choca/perfunde22.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde23.html",
+    "images": [
+      328,
+      123
+    ],
+    "note": "Compare os componentes dos perfis hemodinâmicos. Um cenário misto pode reunir mecanismos de mais de um quadrante.",
+    "title": "Perfunde · Módulo 23 · Choque misto",
+    "id": "Choca/perfunde23.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde24.html",
+    "images": [
+      433,
+      30
+    ],
+    "note": "Relacione pressões intratorácicas, retorno venoso e circulação pulmonar.",
+    "title": "Perfunde · Módulo 24 · O coração-pulmão",
+    "id": "Choca/perfunde24.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde25.html",
+    "images": [
+      326,
+      121
+    ],
+    "note": "Separe aumento de fluxo, pressão de enchimento e tolerância. A responsividade é uma propriedade funcional.",
+    "title": "Perfunde · Módulo 25 · Ressuscitação volêmica",
+    "id": "Choca/perfunde25.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde26.html",
+    "images": [
+      130,
+      129
+    ],
+    "note": "Compare a oferta global e a perfusão regional para explicar como uma pressão aparentemente preservada pode ocultar falha de entrega.",
+    "title": "Perfunde · Módulo 26 · Choque críptico/compensado",
+    "id": "Choca/perfunde26.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde27.html",
+    "images": [
+      328,
+      128
+    ],
+    "note": "Use os quatro perfis para decompor a variável predominante do choque.",
+    "title": "Perfunde · Módulo 27 · Os 4 perfis · radar",
+    "id": "Choca/perfunde27.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde28.html",
+    "images": [
+      141,
+      143,
+      144
+    ],
+    "note": "Compare receptores e efeitos sobre resistência, contratilidade e fluxo. As figuras não fornecem doses.",
+    "title": "Perfunde · Módulo 28 · Vasopressores & inotrópicos",
+    "id": "Choca/perfunde28.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde29.html",
+    "images": [
+      123,
+      129,
+      130
+    ],
+    "note": "Integre fluxo, distribuição microcirculatória e conteúdo arterial no caso do módulo.",
+    "title": "Perfunde · Módulo 29 · Capstone · caso integrado",
+    "id": "Choca/perfunde29.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde30.html",
+    "images": [
+      128,
+      130
+    ],
+    "note": "Use os esquemas como síntese da classificação por mecanismo e da cadeia da oferta de oxigênio.",
+    "title": "Perfunde · Módulo 30 · Exame global de domínio",
+    "id": "Choca/perfunde30.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde28a.html",
+    "images": [
+      391
+    ],
+    "note": "Observe a cadeia receptor, transdução e resposta. O mesmo sinal molecular pode produzir efeitos diferentes entre tecidos.",
+    "title": "Perfunde · Módulo 28A · Gramática farmacodinâmica",
+    "id": "Choca/perfunde28a.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde28b.html",
+    "images": [
+      141,
+      142
+    ],
+    "note": "Compare os mecanismos adrenérgicos e os termos hemodinâmicos que podem mudar.",
+    "title": "Perfunde · Módulo 28B · Vasopressores catecolaminérgicos",
+    "id": "Choca/perfunde28b.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde28c.html",
+    "images": [
+      144
+    ],
+    "note": "Localize o receptor V1 e seu efeito no tônus vascular.",
+    "title": "Perfunde · Módulo 28C · Vasopressina · vasopressor não-adrenérgico",
+    "id": "Choca/perfunde28c.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde28d.html",
+    "images": [
+      143,
+      123
+    ],
+    "note": "Relacione contratilidade e volume sistólico antes de inferir o efeito sobre o débito.",
+    "title": "Perfunde · Módulo 28D · Inotrópicos",
+    "id": "Choca/perfunde28d.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde28e.html",
+    "images": [
+      143,
+      123
+    ],
+    "note": "A dobutamina modifica a contratilidade, mas o débito final depende também de enchimento e carga de ejeção.",
+    "title": "Perfunde · Módulo 28E · Dobutamina · fluxo × pressão",
+    "id": "Choca/perfunde28e.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde28f.html",
+    "images": [
+      122,
+      123
+    ],
+    "note": "Separe alívio da carga de ejeção e alteração do fluxo. As figuras são referências fisiológicas, sem detalhar cada fármaco.",
+    "title": "Perfunde · Módulo 28F · Inodilatadores & vasodilatadores",
+    "id": "Choca/perfunde28f.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde28g.html",
+    "images": [
+      128,
+      141,
+      143
+    ],
+    "note": "Relacione cada mecanismo farmacológico ao componente hemodinâmico que se pretende estudar.",
+    "title": "Perfunde · Módulo 28G · Combinações por fenótipo",
+    "id": "Choca/perfunde28g.html"
+  },
+  {
+    "repo": "Choca",
+    "file": "perfunde28h.html",
+    "images": [
+      391,
+      143
+    ],
+    "note": "A relação receptor-resposta ajuda a explicar por que concentração, contexto e efeito precisam ser distinguidos. As figuras não representam o preparo de infusões.",
+    "title": "Perfunde · Módulo 28H · Segurança operacional (referência §11)",
+    "id": "Choca/perfunde28h.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "respira-ponte-01-volumes-capacidades.html",
+    "images": [
+      235,
+      236
+    ],
+    "note": "Relacione a estrutura e a mecânica representadas com as medidas funcionais discutidas neste módulo. A figura é esquemática e não substitui os traçados do instrumento.",
+    "title": "Respira · Ponte Funcional · RF-01 · Volumes e Capacidades",
+    "id": "Respira/respira-ponte-01-volumes-capacidades.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "respira-ponte-02-espirometria.html",
+    "images": [
+      265,
+      237
+    ],
+    "note": "Relacione a estrutura e a mecânica representadas com as medidas funcionais discutidas neste módulo. A figura é esquemática e não substitui os traçados do instrumento.",
+    "title": "Respira · Ponte Funcional · RF-02 · Espirometria",
+    "id": "Respira/respira-ponte-02-espirometria.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "respira-ponte-03-padroes.html",
+    "images": [
+      291,
+      293
+    ],
+    "note": "Relacione a estrutura e a mecânica representadas com as medidas funcionais discutidas neste módulo. A figura é esquemática e não substitui os traçados do instrumento.",
+    "title": "Respira · Ponte Funcional · RF-03 · Padrões Funcionais",
+    "id": "Respira/respira-ponte-03-padroes.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "respira-ponte-04-dlco.html",
+    "images": [
+      228,
+      241
+    ],
+    "note": "Relacione a estrutura e a mecânica representadas com as medidas funcionais discutidas neste módulo. A figura é esquemática e não substitui os traçados do instrumento.",
+    "title": "Respira · Ponte Funcional · RF-04 · DLCO e troca",
+    "id": "Respira/respira-ponte-04-dlco.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "respira-ocupacional-01-profissao-sinal-vital.html",
+    "images": [
+      291,
+      292
+    ],
+    "note": "As figuras ilustram padrões de lesão e repercussão funcional. A história de exposição e a relação temporal são necessárias para discutir o nexo ocupacional.",
+    "title": "Respira · Ocupacional · RO-01 · Profissão como sinal vital",
+    "id": "Respira/respira-ocupacional-01-profissao-sinal-vital.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "respira-ocupacional-02-poeiras-minerais.html",
+    "images": [
+      293,
+      228
+    ],
+    "note": "As figuras ilustram padrões de lesão e repercussão funcional. A história de exposição e a relação temporal são necessárias para discutir o nexo ocupacional.",
+    "title": "Respira · Ocupacional · RO-02 · Poeiras minerais",
+    "id": "Respira/respira-ocupacional-02-poeiras-minerais.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "respira-ocupacional-03-rural-biomassa.html",
+    "images": [
+      291,
+      292
+    ],
+    "note": "As figuras ilustram padrões de lesão e repercussão funcional. A história de exposição e a relação temporal são necessárias para discutir o nexo ocupacional.",
+    "title": "Respira · Ocupacional · RO-03 · Pulmão rural e biomassa",
+    "id": "Respira/respira-ocupacional-03-rural-biomassa.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "respira-ocupacional-04-asma-ocupacional.html",
+    "images": [
+      291,
+      292
+    ],
+    "note": "As figuras ilustram padrões de lesão e repercussão funcional. A história de exposição e a relação temporal são necessárias para discutir o nexo ocupacional.",
+    "title": "Respira · Ocupacional · RO-04 · Solda, tinta e asma ocupacional",
+    "id": "Respira/respira-ocupacional-04-asma-ocupacional.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "respira-ocupacional-05-silicose-jateamento.html",
+    "images": [
+      293,
+      228
+    ],
+    "note": "As figuras ilustram padrões de lesão e repercussão funcional. A história de exposição e a relação temporal são necessárias para discutir o nexo ocupacional.",
+    "title": "Respira · Ocupacional · RO-05 · Silicose acelerada do jateamento",
+    "id": "Respira/respira-ocupacional-05-silicose-jateamento.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "respira-ocupacional-06-dpoc-biomassa.html",
+    "images": [
+      291,
+      292
+    ],
+    "note": "As figuras ilustram padrões de lesão e repercussão funcional. A história de exposição e a relação temporal são necessárias para discutir o nexo ocupacional.",
+    "title": "Respira · Ocupacional · RO-06 · DPOC da biomassa",
+    "id": "Respira/respira-ocupacional-06-dpoc-biomassa.html"
+  },
+  {
+    "repo": "Respira",
+    "file": "respira-ocupacional-exploracao.html",
+    "images": [
+      291,
+      292
+    ],
+    "note": "As figuras ilustram padrões de lesão e repercussão funcional. A história de exposição e a relação temporal são necessárias para discutir o nexo ocupacional.",
+    "title": "Respira · Ocupacional · Exploração",
+    "id": "Respira/respira-ocupacional-exploracao.html"
+  },
+  {
+    "repo": "CAD",
+    "file": "app/index.html",
+    "images": [
+      315,
+      356,
+      138
+    ],
+    "note": "Relacione produção de ácidos, reserva de bicarbonato e distribuição do potássio. As imagens apoiam a fisiopatologia e não substituem os cenários do núcleo.",
+    "title": "CAD 360 — Núcleo (socrático + canônico)",
+    "id": "CAD/app/index.html"
+  },
+  {
+    "repo": "CAD",
+    "file": "tratado/index.html",
+    "images": [
+      315,
+      356,
+      355
+    ],
+    "note": "Separe acidose com ânion gap elevado, compensação respiratória e efeito osmótico da água. Consulte as distinções e exceções desenvolvidas no tratado.",
+    "title": "CAD — Tratado de Bolso / Plantão / Profundo",
+    "id": "CAD/tratado/index.html"
+  },
+  {
+    "repo": "CAD",
+    "file": "painel/index.html",
+    "images": [
+      311,
+      314,
+      315
+    ],
+    "note": "Leia a evolução do distúrbio primário, da compensação e do ânion gap ao longo da série. As pranchas não contêm os dados cronológicos do painel.",
+    "title": "Evolução gasométrica — série cronológica",
+    "id": "CAD/painel/index.html"
+  }
+]

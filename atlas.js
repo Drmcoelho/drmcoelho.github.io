@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s),norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-const layers={canonical:'Canônica',advanced:'Aprofundada',applied:'Aplicada'};
+const layers={canonical:'Canônica',advanced:'Aprofundada',applied:'Aplicada',illustrated:'Prancha ilustrada'};
 let modules=[],items=[],filtered=[],page=0,current=0;const size=24;
 function render(reset=true){
  if(reset)page=0;
@@ -22,4 +22,4 @@ $('#close').onclick=()=>$('dialog').close();$('#back').onclick=()=>openImage(cur
 $('dialog').addEventListener('keydown',e=>{if(e.key==='ArrowLeft'&&current>0)openImage(current-1);if(e.key==='ArrowRight'&&current<filtered.length-1)openImage(current+1)});
 $('#prev').onclick=()=>{page--;render(false)};$('#next').onclick=()=>{page++;render(false)};
 ['#search','#system','#layer','#module'].forEach(s=>$(s).addEventListener(s==='#search'?'input':'change',()=>render()));
-fetch('atlas-data.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{modules=d.modules||[];modules.forEach(m=>{const o=document.createElement('option');o.value=m.id;o.textContent=m.repo+' · '+m.title;$('#module').append(o)});items=d.items.sort((a,b)=>Number(a.id.split('-').pop())-Number(b.id.split('-').pop()));const p=new URLSearchParams(location.search);$('#module').value=p.get('modulo')||'';$('#system').value=p.get('sistema')||'';$('#layer').value=p.get('camada')||'';$('#search').value=p.get('busca')||'';render()}).catch(()=>{$('#count').textContent='Não foi possível carregar o acervo. Atualize a página para tentar novamente.'});
+fetch('atlas-data.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{modules=d.modules||[];modules.forEach(m=>{const o=document.createElement('option');o.value=m.id;o.textContent=m.repo+' · '+m.title;$('#module').append(o)});items=d.items.sort((a,b)=>(b.layer==='illustrated')-(a.layer==='illustrated')||Number(a.id.split('-').pop())-Number(b.id.split('-').pop()));const p=new URLSearchParams(location.search);$('#module').value=p.get('modulo')||'';$('#system').value=p.get('sistema')||'';$('#layer').value=p.get('camada')||'';$('#search').value=p.get('busca')||'';render()}).catch(()=>{$('#count').textContent='Não foi possível carregar o acervo. Atualize a página para tentar novamente.'});

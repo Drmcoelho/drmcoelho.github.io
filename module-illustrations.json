@@ -181,26 +181,26 @@
   {
     "repo": "Respira",
     "file": "ventila5.html",
-    "images": [
-      71,
-      471,
-      266
-    ],
-    "note": "No VCV, o volume é controlado e a pressão depende da resistência, complacência e fluxo.",
+    "images": [],
+    "note": "Compare primeiro as curvas de volume e fluxo, mantidas iguais. Em seguida observe a pressão de pico e a pressão de platô durante uma pausa com fluxo zero. O aumento de resistência amplia a diferença entre pico e platô. A queda da complacência eleva o componente elástico.",
     "title": "Ventila · 05 · VCV por dentro",
-    "id": "Respira/ventila5.html"
+    "id": "Respira/ventila5.html",
+    "url": "https://drmcoelho.github.io/Respira/ventila5.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-004"
+    ]
   },
   {
     "repo": "Respira",
     "file": "ventila6.html",
-    "images": [
-      72,
-      472,
-      261
-    ],
-    "note": "No PCV, pressão e tempo são definidos. O volume entregue depende da mecânica e do tempo disponível.",
+    "images": [],
+    "note": "Compare a mesma pressão aplicada em três mecânicas respiratórias. A resistência maior retarda o enchimento. A complacência menor reduz o volume de equilíbrio. As consequências são diferentes mesmo que o volume final caia nos dois casos.",
     "title": "Ventila · 06 · PCV por dentro",
-    "id": "Respira/ventila6.html"
+    "id": "Respira/ventila6.html",
+    "url": "https://drmcoelho.github.io/Respira/ventila6.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-005"
+    ]
   },
   {
     "repo": "Respira",
@@ -228,14 +228,14 @@
   {
     "repo": "Respira",
     "file": "ventila9.html",
-    "images": [
-      281,
-      282,
-      283
-    ],
-    "note": "Compare a relação temporal entre esforço e insuflação. Identifique qual sinal começa primeiro.",
+    "images": [],
+    "note": "Siga a atividade inspiratória e o início da insuflação. No esforço ineficaz não há ciclo correspondente. No duplo disparo pelo paciente, o esforço começa antes e pode persistir por dois ciclos. No disparo reverso, a insuflação vem antes do esforço associado.",
     "title": "Ventila · 09 · Assincronias — quando o dueto vira briga",
-    "id": "Respira/ventila9.html"
+    "id": "Respira/ventila9.html",
+    "url": "https://drmcoelho.github.io/Respira/ventila9.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-006"
+    ]
   },
   {
     "repo": "Respira",
@@ -336,14 +336,14 @@
   {
     "repo": "Respira",
     "file": "ventila18.html",
-    "images": [
-      291,
-      292,
-      289
-    ],
-    "note": "Identifique obstrução, limitação expiratória e fluxo que não retorna à linha de base antes do ciclo seguinte.",
+    "images": [],
+    "note": "Compare o tempo disponível para a saída do ar na mesma mecânica obstrutiva. O fluxo expiratório ainda presente quando começa o novo ciclo sugere esvaziamento incompleto. A hiperinsuflação dinâmica pode elevar a pressão intratorácica e comprometer o retorno venoso.",
     "title": "Ventila 18 · Obstrutivo grave: dar tempo para sair",
-    "id": "Respira/ventila18.html"
+    "id": "Respira/ventila18.html",
+    "url": "https://drmcoelho.github.io/Respira/ventila18.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-007"
+    ]
   },
   {
     "repo": "Respira",
@@ -491,13 +491,14 @@
   {
     "repo": "Filtra",
     "file": "filtra1.html",
-    "images": [
-      151,
-      352
-    ],
-    "note": "Localize o corpúsculo renal e separe pressão de filtração do coeficiente Kf.",
+    "images": [],
+    "note": "A mesma redução da diurese exige investigar mecanismos diferentes. Compare menor pressão capilar, perda de área ou permeabilidade glomerular e pressão retrógrada por obstrução. A lesão intrínseca desenhada é glomerular e não representa todas as formas de lesão renal.",
     "title": "FILTRA · M1 — O néfron / forças de Starling glomerulares",
-    "id": "Filtra/filtra1.html"
+    "id": "Filtra/filtra1.html",
+    "url": "https://drmcoelho.github.io/Filtra/filtra1.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-001"
+    ]
   },
   {
     "repo": "Filtra",
@@ -713,13 +714,14 @@
   {
     "repo": "Filtra",
     "file": "filtra21.html",
-    "images": [
-      357,
-      159
-    ],
-    "note": "Localize a membrana e distinga a remoção de solutos da retirada de água. O esquema não quantifica KoA nem sieving.",
+    "images": [],
+    "note": "Siga o sangue dentro das fibras e o dialisato fora delas, em sentidos opostos. Depois compare área de troca e renovação dos líquidos. Os desenhos de fluxo são qualitativos. Pouco sangue renovado significa Qb menor, e pouco dialisato renovado significa Qd menor, mantendo a outra variável constante.",
     "title": "FILTRA · M21 — A membrana e o clearance: KoA, sieving, backfiltration",
-    "id": "Filtra/filtra21.html"
+    "id": "Filtra/filtra21.html",
+    "url": "https://drmcoelho.github.io/Filtra/filtra21.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-002"
+    ]
   },
   {
     "repo": "Filtra",
@@ -735,13 +737,14 @@
   {
     "repo": "Filtra",
     "file": "filtra23.html",
-    "images": [
-      159,
-      559
-    ],
-    "note": "Compare a retirada extracorpórea de água com o balanço do organismo. A prancha não representa a velocidade de refilling.",
+    "images": [],
+    "note": "A ultrafiltração retira água do plasma através do circuito. O interstício repõe o compartimento vascular por refilling. Se a retirada supera a reposição, o volume plasmático pode cair mesmo enquanto persiste edema.",
     "title": "FILTRA · M23 — Ultrafiltração e o balanço de volume: peso seco, taxa de UF, refilling",
-    "id": "Filtra/filtra23.html"
+    "id": "Filtra/filtra23.html",
+    "url": "https://drmcoelho.github.io/Filtra/filtra23.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-008"
+    ]
   },
   {
     "repo": "Filtra",
@@ -769,13 +772,14 @@
   {
     "repo": "Filtra",
     "file": "filtra26.html",
-    "images": [
-      157,
-      151
-    ],
-    "note": "Compare o circuito extracorpóreo com o organismo que contém a ureia. As imagens são contextuais, sem representar o modelo bicompartimental.",
+    "images": [],
+    "note": "Leia os três momentos como uma história de remoção e redistribuição. O compartimento acessível perde ureia mais rapidamente durante a sessão. Ao cessar a depuração, a transferência dos tecidos eleva sua concentração sem criar nova ureia.",
     "title": "FILTRA · M26 — Cinética da ureia: compartimento único × duplo e o rebote",
-    "id": "Filtra/filtra26.html"
+    "id": "Filtra/filtra26.html",
+    "url": "https://drmcoelho.github.io/Filtra/filtra26.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-003"
+    ]
   },
   {
     "repo": "Filtra",

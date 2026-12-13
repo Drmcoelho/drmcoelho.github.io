@@ -24,3 +24,8 @@ Referências adicionais
 ### Restrição, mecânica mista e transporte tubular
 
 Seis novas pranchas raster em Ventila 27–28 e Filtra 5–8. As quatro sínteses tubulares anteriores foram substituídas nas páginas após revisão da localização dos transportadores e direção das setas. Arquivos antigos preservados no repositório como histórico. Texto equivalente e referências acompanham as imagens. Conteúdo de casos, laboratórios e motores preservado, com correções editoriais registradas quando necessárias. Metadados de revisão clínica independente permanecem não registrados. O Atlas reúne 614 imagens, sendo 14 composições aplicadas.
+
+
+### Balanços corporais e interação coração-pulmão
+
+Seis novas pranchas em Filtra 9–13 e Ventila 19. Comparam volume e enchimento efetivo, água livre e natremia, redistribuição e remoção de K, cálcio total e ionizado, recuperação de bicarbonato e geração de base, retorno venoso e pós-carga do VD. Texto equivalente, limites e referências acompanham as imagens. O Atlas reúne 620 imagens, com 20 composições aplicadas. Revisão clínica independente não registrada.

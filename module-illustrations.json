@@ -348,14 +348,14 @@
   {
     "repo": "Respira",
     "file": "ventila19.html",
-    "images": [
-      433,
-      30,
-      337
-    ],
-    "note": "Observe como pressões intratorácicas e resistência vascular pulmonar conectam ventilação e ventrículo direito.",
+    "images": [],
+    "note": "A pressão positiva pode reduzir o gradiente para o retorno venoso e modificar a resistência da circulação pulmonar. Recrutamento e hiperdistensão têm efeitos diferentes. O VD dilatado e o deslocamento septal podem comprometer o enchimento do VE, mesmo quando a oxigenação melhora.",
     "title": "Ventila 19 · Coração-pulmão: o ventrículo direito no ventilador",
-    "id": "Respira/ventila19.html"
+    "id": "Respira/ventila19.html",
+    "url": "https://drmcoelho.github.io/Respira/ventila19.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-020"
+    ]
   },
   {
     "repo": "Respira",
@@ -584,58 +584,62 @@
   {
     "repo": "Filtra",
     "file": "filtra9.html",
-    "images": [
-      559,
-      324
-    ],
-    "note": "Compare saldo hídrico corporal e perfusão orgânica. Uma alteração de peso não especifica a distribuição intravascular da água.",
+    "images": [],
+    "note": "Compare perda real de volume, insuficiência cardíaca congestiva e cirrose com vasodilatação. Nos dois últimos contextos pode haver expansão extracelular e baixo enchimento arterial efetivo simultaneamente. Isso ajuda a explicar retenção renal de sódio apesar do edema, sem transformar todo edema em prova de subenchimento.",
     "title": "FILTRA · M9 — Sódio e volume: o volume circulante efetivo",
-    "id": "Filtra/filtra9.html"
+    "id": "Filtra/filtra9.html",
+    "url": "https://drmcoelho.github.io/Filtra/filtra9.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-015"
+    ]
   },
   {
     "repo": "Filtra",
     "file": "filtra10.html",
-    "images": [
-      355,
-      156
-    ],
-    "note": "Compare entrada e saída de água das células e relacione o ducto coletor ao controle renal da água livre.",
+    "images": [],
+    "note": "Siga a água que retorna ao organismo quando há antidiurese e a água que permanece no lúmen quando falta ação eficaz do ADH. Se os demais balanços não mudarem proporcionalmente, retenção relativa de água tende a reduzir a natremia e perda de água sem reposição suficiente tende a elevá-la.",
     "title": "FILTRA · M10 — Água livre e o sódio: disnatremias são distúrbios de água",
-    "id": "Filtra/filtra10.html"
+    "id": "Filtra/filtra10.html",
+    "url": "https://drmcoelho.github.io/Filtra/filtra10.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-016"
+    ]
   },
   {
     "repo": "Filtra",
     "file": "filtra11.html",
-    "images": [
-      138,
-      160
-    ],
-    "note": "Observe a ligação entre potássio e atividade elétrica. O desenho do ECG é esquemático e não prevê uma sequência obrigatória.",
+    "images": [],
+    "note": "O primeiro balanço desloca K entre célula e plasma; o segundo muda o que entra e sai do corpo. Na CAD, perdas urinárias e redistribuição podem produzir K plasmático normal ou alto apesar de depleção corporal. A entrada celular após insulina pode revelar esse déficit.",
     "title": "FILTRA · M11 — Potássio: o gradiente, o estoque e o eletrólito que mata",
-    "id": "Filtra/filtra11.html"
+    "id": "Filtra/filtra11.html",
+    "url": "https://drmcoelho.github.io/Filtra/filtra11.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-017"
+    ]
   },
   {
     "repo": "Filtra",
     "file": "filtra12.html",
-    "images": [
-      160,
-      151
-    ],
-    "note": "O mapa situa cálcio e magnésio no meio interno. É uma visão geral, sem representar todo o eixo fósforo-PTH-vitamina D.",
+    "images": [],
+    "note": "Compare duas alterações diferentes. A redução de albumina pode diminuir o cálcio ligado e o total sem reduzir o ionizado. Na alcalose, maior ligação à albumina pode reduzir o ionizado mesmo com total semelhante. Os desenhos de ligação são qualitativos e essas alterações podem coexistir com distúrbios reais de cálcio.",
     "title": "FILTRA · M12 — Cálcio, fósforo e magnésio: o eixo ósseo-mineral",
-    "id": "Filtra/filtra12.html"
+    "id": "Filtra/filtra12.html",
+    "url": "https://drmcoelho.github.io/Filtra/filtra12.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-018"
+    ]
   },
   {
     "repo": "Filtra",
     "file": "filtra13.html",
-    "images": [
-      356,
-      314,
-      315
-    ],
-    "note": "Relacione excreção de ácidos e regeneração de bicarbonato ao padrão gasométrico. Separe compensação esperada de distúrbio misto.",
+    "images": [],
+    "note": "No circuito de recuperação do bicarbonato filtrado, o H secretado pode ser reciclado. Na geração líquida de base, o destino final do ácido importa. A produção proximal de amônia e o transporte por diferentes segmentos se conectam à excreção urinária de NH₄ e de ácido titulável.",
     "title": "FILTRA · M13 — Ácido-base renal: HCO₃, NH₄⁺, ânion gap e delta-delta",
-    "id": "Filtra/filtra13.html"
+    "id": "Filtra/filtra13.html",
+    "url": "https://drmcoelho.github.io/Filtra/filtra13.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-019"
+    ]
   },
   {
     "repo": "Filtra",

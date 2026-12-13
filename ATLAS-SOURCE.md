@@ -19,3 +19,8 @@ Referências adicionais
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC8509510/
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC3433116/
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC10278774/
+
+
+### Restrição, mecânica mista e transporte tubular
+
+Seis novas pranchas raster em Ventila 27–28 e Filtra 5–8. As quatro sínteses tubulares anteriores foram substituídas nas páginas após revisão da localização dos transportadores e direção das setas. Arquivos antigos preservados no repositório como histórico. Texto equivalente e referências acompanham as imagens. Conteúdo de casos, laboratórios e motores preservado, com correções editoriais registradas quando necessárias. Metadados de revisão clínica independente permanecem não registrados. O Atlas reúne 614 imagens, sendo 14 composições aplicadas.

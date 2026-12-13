@@ -444,26 +444,26 @@
   {
     "repo": "Respira",
     "file": "ventila27.html",
-    "images": [
-      293,
-      236,
-      228
-    ],
-    "note": "Relacione espessamento intersticial, perda de complacência e barreira de difusão ao pulmão restritivo.",
+    "images": [],
+    "note": "Compare a mesma entrega de 360 mL em sistemas com complacências diferentes. O exemplo fibrótico mostra por que mais pressão pode distender unidades já abertas sem recuperar uma área proporcional de troca. Baixa complacência, volume aerado e recrutabilidade são conceitos relacionados, mas distintos.",
     "title": "Ventila 27 · Pulmão restritivo: ventilar pulmão pequeno e duro",
-    "id": "Respira/ventila27.html"
+    "id": "Respira/ventila27.html",
+    "url": "https://drmcoelho.github.io/Respira/ventila27.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-009"
+    ]
   },
   {
     "repo": "Respira",
     "file": "ventila28.html",
-    "images": [
-      291,
-      293,
-      267
-    ],
-    "note": "Compare simultaneamente limitação ao fluxo, rigidez pulmonar e esvaziamento incompleto.",
+    "images": [],
+    "note": "Siga duas regiões ligadas em paralelo à mesma via aérea. A região de alta resistência demora a esvaziar; a pouco complacente expande menos para uma mesma pressão. O desenho separa regiões para tornar o raciocínio visível, sem propor que a doença real tenha fronteiras tão nítidas.",
     "title": "Ventila 28 · Pulmão misto: quando o ar não entra, não sai e ainda não cabe",
-    "id": "Respira/ventila28.html"
+    "id": "Respira/ventila28.html",
+    "url": "https://drmcoelho.github.io/Respira/ventila28.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-010"
+    ]
   },
   {
     "repo": "Respira",
@@ -536,46 +536,50 @@
   {
     "repo": "Filtra",
     "file": "filtra5.html",
-    "images": [
-      153,
-      151
-    ],
-    "note": "Localize o túbulo proximal e as substâncias reabsorvidas. A prancha é uma referência anatômica, sem detalhar todos os transportadores.",
+    "images": [],
+    "note": "Os três painéis mantêm lúmen à esquerda e interstício à direita. SGLT2 usa o gradiente de Na⁺ sustentado pela ATPase basolateral. A recuperação do bicarbonato filtrado depende de sua conversão luminal em CO₂ e da regeneração intracelular. O manitol permanece no lúmen e reduz a reabsorção osmótica de água.",
     "title": "FILTRA · M5 — TCP: SGLT2, anidrase carbônica, manitol",
-    "id": "Filtra/filtra5.html"
+    "id": "Filtra/filtra5.html",
+    "url": "https://drmcoelho.github.io/Filtra/filtra5.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-011"
+    ]
   },
   {
     "repo": "Filtra",
     "file": "filtra6.html",
-    "images": [
-      154,
-      151
-    ],
-    "note": "Compare os segmentos descendente e ascendente da alça para acompanhar a organização do gradiente medular.",
+    "images": [],
+    "note": "Localize o NKCC2 na membrana apical do ramo ascendente espesso. Ele transporta 1 Na⁺, 1 K⁺ e 2 Cl⁻ do lúmen para a célula. O K⁺ reciclado pelo ROMK contribui para o potencial luminal positivo. Ca²⁺ e Mg²⁺ seguem pela via paracelular, entre células, e não pelo NKCC2.",
     "title": "FILTRA · M6 — Alça de Henle: NKCC2, contracorrente, diuréticos de alça",
-    "id": "Filtra/filtra6.html"
+    "id": "Filtra/filtra6.html",
+    "url": "https://drmcoelho.github.io/Filtra/filtra6.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-012"
+    ]
   },
   {
     "repo": "Filtra",
     "file": "filtra7.html",
-    "images": [
-      155,
-      151
-    ],
-    "note": "Identifique a posição do túbulo distal e compare seu papel com os segmentos anteriores do néfron.",
+    "images": [],
+    "note": "O NCC apical reabsorve NaCl. O cálcio usa uma rota distinta, com entrada por TRPV5 e saída basolateral por NCX e PMCA. O NCX traz Na⁺ para a célula enquanto extrude Ca²⁺. A hipocalciúria associada aos tiazídicos envolve também a adaptação proximal ao balanço de sódio e volume.",
     "title": "FILTRA · M7 — TCD: NCC, manejo de Ca, tiazídicos",
-    "id": "Filtra/filtra7.html"
+    "id": "Filtra/filtra7.html",
+    "url": "https://drmcoelho.github.io/Filtra/filtra7.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-013"
+    ]
   },
   {
     "repo": "Filtra",
     "file": "filtra8.html",
-    "images": [
-      156,
-      355
-    ],
-    "note": "Localize o ajuste final de água e eletrólitos. A prancha de disnatremias ilustra o efeito osmótico sobre o volume celular.",
+    "images": [],
+    "note": "Na célula principal, Na⁺ entra pelo ENaC e K⁺ sai pelo ROMK, ambos apicais; a Na⁺/K⁺-ATPase fica na face basolateral. O ADH atua no V2 basolateral para aumentar AQP2 apical. A secreção de H⁺ é mostrada em outra célula, a intercalada α, separada da principal.",
     "title": "FILTRA · M8 — Ducto coletor: ENaC/aldosterona, ADH; poupadores de K e vaptanos",
-    "id": "Filtra/filtra8.html"
+    "id": "Filtra/filtra8.html",
+    "url": "https://drmcoelho.github.io/Filtra/filtra8.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-014"
+    ]
   },
   {
     "repo": "Filtra",

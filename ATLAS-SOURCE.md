@@ -29,3 +29,8 @@ Seis novas pranchas raster em Ventila 27–28 e Filtra 5–8. As quatro síntese
 ### Balanços corporais e interação coração-pulmão
 
 Seis novas pranchas em Filtra 9–13 e Ventila 19. Comparam volume e enchimento efetivo, água livre e natremia, redistribuição e remoção de K, cálcio total e ionizado, recuperação de bicarbonato e geração de base, retorno venoso e pós-carga do VD. Texto equivalente, limites e referências acompanham as imagens. O Atlas reúne 620 imagens, com 20 composições aplicadas. Revisão clínica independente não registrada.
+
+
+### Investigação renal, intervenções e automação ventilatória
+
+Seis pranchas raster geradas com image_gen e revisadas quanto ao mecanismo em Filtra 15–19 e Ventila 7. Legendas, perguntas e limites editáveis acompanham cada imagem. Originais, prompts e registro de revisão preservados em outputs/pranchas-aplicadas-v6. Total: 626 imagens, 26 aplicadas. Revisão clínica independente não registrada.

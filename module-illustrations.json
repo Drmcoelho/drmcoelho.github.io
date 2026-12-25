@@ -205,13 +205,14 @@
   {
     "repo": "Respira",
     "file": "ventila7.html",
-    "images": [
-      75,
-      475
-    ],
-    "note": "A adaptação entre ciclos busca um volume-alvo por meio de ajustes na pressão. Observe o que o controlador mede.",
+    "images": [],
+    "note": "A malha compara o volume entregue ao alvo e ajusta a pressão entre ciclos. Se o esforço do paciente aumenta e eleva o volume, o controlador pode reduzir a pressão mesmo sem melhora da mecânica.",
     "title": "Ventila · 07 · Híbridos (PRVC) por dentro",
-    "id": "Respira/ventila7.html"
+    "id": "Respira/ventila7.html",
+    "url": "https://drmcoelho.github.io/Respira/ventila7.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-026"
+    ]
   },
   {
     "repo": "Respira",
@@ -655,58 +656,62 @@
   {
     "repo": "Filtra",
     "file": "filtra15.html",
-    "images": [
-      151,
-      352
-    ],
-    "note": "Separe a função renal do marcador usado para estimá-la. A filtração representada não mede diretamente creatinina ou ureia.",
+    "images": [],
+    "note": "O rim pode reter sódio apesar de haver lesão. Compare conservação tubular, efeito do diurético e sedimento: a mesma FENa não encerra o diagnóstico.",
     "title": "FILTRA · M15 — Ureia, creatinina, eGFR e a urina: os índices",
-    "id": "Filtra/filtra15.html"
+    "id": "Filtra/filtra15.html",
+    "url": "https://drmcoelho.github.io/Filtra/filtra15.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-021"
+    ]
   },
   {
     "repo": "Filtra",
     "file": "filtra16.html",
-    "images": [
-      353,
-      351
-    ],
-    "note": "Compare causas pré-renais, intrínsecas e pós-renais com a organização funcional do néfron.",
+    "images": [],
+    "note": "Menor perfusão, dano do parênquima e obstrução podem reduzir a filtração por caminhos distintos e coexistir. O estágio descreve gravidade; a investigação procura a causa.",
     "title": "FILTRA · M16 — A LRA por mecanismo: KDIGO, pré-renal / intrínseca / pós-renal",
-    "id": "Filtra/filtra16.html"
+    "id": "Filtra/filtra16.html",
+    "url": "https://drmcoelho.github.io/Filtra/filtra16.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-022"
+    ]
   },
   {
     "repo": "Filtra",
     "file": "filtra17.html",
-    "images": [
-      153,
-      154,
-      156
-    ],
-    "note": "Percorra os segmentos tubulares para localizar onde os mecanismos diuréticos alteram o transporte.",
+    "images": [],
+    "note": "O bloqueio na alça aumenta a entrega distal de sódio. Segmentos seguintes podem reabsorver parte desse sódio; atingir outro segmento pode ampliar a natriurese, com resposta e riscos dependentes do contexto.",
     "title": "FILTRA · M17 — Farmacologia diurética integrada (capstone)",
-    "id": "Filtra/filtra17.html"
+    "id": "Filtra/filtra17.html",
+    "url": "https://drmcoelho.github.io/Filtra/filtra17.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-023"
+    ]
   },
   {
     "repo": "Filtra",
     "file": "filtra18.html",
-    "images": [
-      351,
-      324
-    ],
-    "note": "Conecte autorregulação e pressão de perfusão à fisiologia endócrino-renal discutida no módulo.",
+    "images": [],
+    "note": "Compare a arteríola eferente sob ação da angiotensina II e após bloqueio do sistema. Menor tônus eferente pode reduzir pressão glomerular e filtração, sem demonstrar, por si só, dano estrutural.",
     "title": "FILTRA · M18 — Anti-HTN, RAAS e eixo endócrino-renal [capstone]",
-    "id": "Filtra/filtra18.html"
+    "id": "Filtra/filtra18.html",
+    "url": "https://drmcoelho.github.io/Filtra/filtra18.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-024"
+    ]
   },
   {
     "repo": "Filtra",
     "file": "filtra19.html",
-    "images": [
-      157,
-      159
-    ],
-    "note": "Diferencie transporte de solutos e movimento de água através da membrana. Difusão e ultrafiltração respondem a gradientes distintos.",
+    "images": [],
+    "note": "Na difusão, o gradiente favorece a passagem do soluto; na convecção, o fluxo de água arrasta solutos permeáveis. Adsorção retém moléculas na superfície ou matriz do material. Retirar soluto e retirar volume são objetivos relacionados, mas distintos.",
     "title": "FILTRA · M19 — Princípios físicos do transporte (difusão, convecção, UF, adsorção)",
-    "id": "Filtra/filtra19.html"
+    "id": "Filtra/filtra19.html",
+    "url": "https://drmcoelho.github.io/Filtra/filtra19.html",
+    "illustrated_images": [
+      "OCTO-APLICADA-025"
+    ]
   },
   {
     "repo": "Filtra",

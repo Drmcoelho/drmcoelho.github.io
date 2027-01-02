@@ -19,11 +19,13 @@ Cada pasta tem só os arquivos alterados, no mesmo caminho do repositório.
 - Perfunde 28/29/30: milrinona sem alegação de "menos arritmia" (DOREMI); noradrenalina no cardiogênico hipotenso (ressalva, gabarito intacto); M16 e M3 com nota de limite do modelo; textos de bastidor retirados (28C, 29).
 - Filtra/Dialisa: leitura completa dos 40 módulos. Correções objetivas em M0, M1, M3, M7, M9, M13, M18, M24, M26, M28, M37, M39 e no hub. Lista em `FILTRA-achados.md`.
 
+- **Ventila (fix7)**: curvas de pressão do V5 que não desenhavam; driving do caso do V5 (27 → 24); TracMan no V13 (dois terços → ≈55%); gabarito de V17–V29 redistribuído por A–D; contagens do índice. Detalhe em `VENTILA-achados.md`.
+
 ## Como reproduzir
-`scripts/fix.py` (faz `git checkout` dos três clones) e depois `fix2.py` … `fix6.py`, nessa ordem.
+`scripts/fix.py` (faz `git checkout` dos três clones) e depois `fix2.py` … `fix7.py`, nessa ordem.
 
 ## Cobertura da leitura
-`cobertura.json`: um registro por arquivo (lido ou não, e os achados). Hoje: 56 de 166.
+`cobertura.json`: um registro por arquivo (lido ou não, e os achados). Hoje: 87 de 166 (Filtra · Dialisa e Ventila completos).
 
 ## Em aberto
 - Alternativa certa é a mais longa: Respira 90%, Filtra/Dialisa 85%, Perfunde 64%. Posição da resposta está equilibrada em todos.

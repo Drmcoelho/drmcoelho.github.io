@@ -171,158 +171,241 @@
 },
 "Respira/ventila.html": {
 "chars": 7714,
-"lido": false,
-"achados": []
+"lido": "texto",
+"achados": [
+"dizia '17 publicados / 17 etapas', 'módulos 17–26' e 'Dez módulos' — há 30 (00–29); corrigido",
+"descrição do M13 dizia 'reduz espaço morto/resistência'; o M13 ensina que o ganho de espaço morto é modesto — alinhado; a etiqueta 'Espaço morto' do cartão ficou",
+"menu aponta para Alimenta, Metaboliza e Consciência (braços vazios)"
+]
 },
 "Respira/ventila0.html": {
 "chars": 4068,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"rodapé '00/12' (há 30 módulos)",
+"legendas de fotos sem acento ('variaveis', 'Licenca', 'Nao') — padrão em todo o Ventila"
+]
 },
 "Respira/ventila1.html": {
 "chars": 4275,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Respira/ventila10.html": {
 "chars": 5418,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"rodapé '10/13'",
+"questões do quiz sem feedback de 5 campos no extrator — conferir se aparecem na tela"
+]
 },
 "Respira/ventila11.html": {
 "chars": 4177,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"rodapé '11/13'"
+]
 },
 "Respira/ventila12.html": {
 "chars": 4238,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"'cuff-leak ausente teria previsto' o estridor: superestima o teste (já anotado)",
+"rodapé '12/13'"
+]
 },
 "Respira/ventila13.html": {
 "chars": 6307,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"TracMan: texto dizia que 'cerca de dois terços' do grupo tardio nunca precisaram de TQT; o ensaio dá 44,9% traqueostomizados, ou seja ≈55% — corrigido",
+"caso: 'choque séptico há três semanas' e 'dia 12 de tubo' — conferir se é intencional",
+"rodapé '13 de 14'"
+]
 },
 "Respira/ventila14.html": {
 "chars": 4851,
-"lido": false,
-"achados": []
+"lido": "texto",
+"achados": [
+"Mega Q15 repete 'cuff-leak ausente teria previsto' o estridor",
+"pérola 6 diz que o conserto de duplo-disparo × reverso 'é oposto'; a prancha nova do V9 diz 'individualizar' — alinhar"
+]
 },
 "Respira/ventila15.html": {
 "chars": 12015,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"título de seção público: 'Quanto pra criança? Quanto pro gordão?' — termo pejorativo em página aberta; decisão dele",
+"rodapé '15 de 15'"
+]
 },
 "Respira/ventila16.html": {
 "chars": 1983,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Respira/ventila17.html": {
 "chars": 3114,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"molde fraco: trilha e quiz são as MESMAS 4 questões; feedback genérico idêntico para qualquer erro; 'figura viva' é três senoides decorativas; Lab usa fórmula arbitrária",
+"gabarito só em A/B e sem embaralhar — redistribuído por A–D (texto intacto)"
+]
 },
 "Respira/ventila18.html": {
 "chars": 3121,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"molde fraco: trilha e quiz são as MESMAS 4 questões; feedback genérico idêntico para qualquer erro; 'figura viva' é três senoides decorativas; Lab usa fórmula arbitrária",
+"gabarito só em A/B e sem embaralhar — redistribuído por A–D (texto intacto)"
+]
 },
 "Respira/ventila19.html": {
 "chars": 3343,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"molde fraco: trilha e quiz são as MESMAS 4 questões; feedback genérico idêntico para qualquer erro; 'figura viva' é três senoides decorativas; Lab usa fórmula arbitrária",
+"gabarito só em A/B e sem embaralhar — redistribuído por A–D (texto intacto)"
+]
 },
 "Respira/ventila2.html": {
 "chars": 4662,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"pressão 'medida na peça Y': muitos ventiladores medem dentro da máquina"
+]
 },
 "Respira/ventila20.html": {
 "chars": 3864,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"molde fraco: trilha e quiz são as MESMAS 4 questões; feedback genérico idêntico para qualquer erro; 'figura viva' é três senoides decorativas; Lab usa fórmula arbitrária",
+"gabarito só em A/B e sem embaralhar — redistribuído por A–D (texto intacto)"
+]
 },
 "Respira/ventila21.html": {
 "chars": 2786,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"molde fraco: trilha e quiz são as MESMAS 4 questões; feedback genérico idêntico para qualquer erro; 'figura viva' é três senoides decorativas; Lab usa fórmula arbitrária",
+"gabarito só em A/B e sem embaralhar — redistribuído por A–D (texto intacto)"
+]
 },
 "Respira/ventila22.html": {
 "chars": 2740,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"molde fraco: trilha e quiz são as MESMAS 4 questões; feedback genérico idêntico para qualquer erro; 'figura viva' é três senoides decorativas; Lab usa fórmula arbitrária",
+"gabarito só em A/B e sem embaralhar — redistribuído por A–D (texto intacto)"
+]
 },
 "Respira/ventila23.html": {
 "chars": 3589,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"molde fraco: trilha e quiz são as MESMAS 4 questões; feedback genérico idêntico para qualquer erro; 'figura viva' é três senoides decorativas; Lab usa fórmula arbitrária",
+"gabarito só em A/B e sem embaralhar — redistribuído por A–D (texto intacto)",
+"'ultraprotação' → 'ultraproteção' (corrigido; também no índice)"
+]
 },
 "Respira/ventila24.html": {
 "chars": 3234,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"molde fraco: trilha e quiz são as MESMAS 4 questões; feedback genérico idêntico para qualquer erro; 'figura viva' é três senoides decorativas; Lab usa fórmula arbitrária",
+"gabarito só em A/B e sem embaralhar — redistribuído por A–D (texto intacto)"
+]
 },
 "Respira/ventila25.html": {
 "chars": 3622,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"molde fraco: trilha e quiz são as MESMAS 4 questões; feedback genérico idêntico para qualquer erro; 'figura viva' é três senoides decorativas; Lab usa fórmula arbitrária",
+"gabarito só em A/B e sem embaralhar — redistribuído por A–D (texto intacto)"
+]
 },
 "Respira/ventila26.html": {
 "chars": 3099,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"molde fraco: trilha e quiz são as MESMAS 4 questões; feedback genérico idêntico para qualquer erro; 'figura viva' é três senoides decorativas; Lab usa fórmula arbitrária",
+"gabarito só em A/B e sem embaralhar — redistribuído por A–D (texto intacto)",
+"alternativas erradas caricatas ('se há Wi-Fi', 'qual sedativo é bonito')"
+]
 },
 "Respira/ventila27.html": {
 "chars": 3216,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"6 questões, todas com gabarito A e sem embaralhar — redistribuído por A–D",
+"trilha = quiz (mesmas questões); feedback genérico",
+"alternativas erradas caricatas ('pH urinário', 'a temperatura', 'a diurese')"
+]
 },
 "Respira/ventila28.html": {
 "chars": 3454,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"6 questões, todas com gabarito A e sem embaralhar — redistribuído por A–D",
+"trilha = quiz (mesmas questões); feedback genérico",
+"alternativas erradas caricatas ('pH urinário', 'a temperatura', 'a diurese')",
+"Q1 cobra que obstrução e restrição pedem ajustes 'opostos'; a prancha do próprio módulo diz que menor VT e mais tempo expiratório 'podem ser complementares' — decisão dele"
+]
 },
 "Respira/ventila29.html": {
 "chars": 3348,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"6 questões, todas com gabarito A e sem embaralhar — redistribuído por A–D",
+"trilha = quiz (mesmas questões); feedback genérico",
+"alternativas erradas caricatas ('pH urinário', 'a temperatura', 'a diurese')"
+]
 },
 "Respira/ventila3.html": {
 "chars": 4884,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Respira/ventila4.html": {
 "chars": 4426,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"titulação de PEEP por LIP/UIP ensinada como regra; o recrutamento continua acima do LIP — cabe ressalva",
+"alternativas corretas muito mais longas que as erradas"
+]
 },
 "Respira/ventila5.html": {
 "chars": 4997,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"caso: platô 32 com PEEP 8 dá driving 24 (o Lab mostra 23); texto e questão diziam ~27 — corrigido em 4 lugares",
+"driving inicial 16 chamada de 'dentro do aceitável', mas o módulo ensina alvo <15",
+"aba 'O contrato': as 3 curvas de pressão não desenhavam (NaN no SVG, erro no console) — corrigido"
+]
 },
 "Respira/ventila6.html": {
 "chars": 5150,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Respira/ventila7.html": {
 "chars": 4206,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Respira/ventila8.html": {
 "chars": 4995,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"esforço ineficaz: a conduta ensinada (PEEP externa, ciclagem, broncodilatador) omite reduzir suporte excessivo; 'subir PS' aparece só como erro, mas PS alto demais é causa clássica — já anotado antes"
+]
 },
 "Respira/ventila9.html": {
 "chars": 4521,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"caso: duplo-disparo em VCV corrigido com 'maior Ti/menor fluxo' — baixar fluxo em drive alto pode gerar fome de fluxo; cabe ressalva"
+]
 },
 "Respira/modules/respira-01-mecanica.html": {
 "chars": 118,

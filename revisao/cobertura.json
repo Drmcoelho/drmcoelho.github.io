@@ -1,0 +1,907 @@
+{
+"Respira/atlas.html": {
+"chars": 789,
+"lido": false,
+"achados": []
+},
+"Respira/ideia.html": {
+"chars": 7557,
+"lido": false,
+"achados": []
+},
+"Respira/index.html": {
+"chars": 7272,
+"lido": false,
+"achados": []
+},
+"Respira/mvp1-interativo.html": {
+"chars": 3548,
+"lido": false,
+"achados": []
+},
+"Respira/mvp1.html": {
+"chars": 246,
+"lido": false,
+"achados": []
+},
+"Respira/mvp10-interativo.html": {
+"chars": 96,
+"lido": false,
+"achados": []
+},
+"Respira/mvp10.html": {
+"chars": 2940,
+"lido": false,
+"achados": []
+},
+"Respira/mvp2-interativo.html": {
+"chars": 3403,
+"lido": false,
+"achados": []
+},
+"Respira/mvp2.html": {
+"chars": 237,
+"lido": false,
+"achados": []
+},
+"Respira/mvp3-interativo.html": {
+"chars": 4305,
+"lido": false,
+"achados": []
+},
+"Respira/mvp3.html": {
+"chars": 230,
+"lido": false,
+"achados": []
+},
+"Respira/mvp4-interativo.html": {
+"chars": 3177,
+"lido": false,
+"achados": []
+},
+"Respira/mvp4.html": {
+"chars": 7860,
+"lido": false,
+"achados": []
+},
+"Respira/mvp5-interativo.html": {
+"chars": 3082,
+"lido": false,
+"achados": []
+},
+"Respira/mvp5.html": {
+"chars": 234,
+"lido": false,
+"achados": []
+},
+"Respira/mvp6-interativo.html": {
+"chars": 94,
+"lido": false,
+"achados": []
+},
+"Respira/mvp6.html": {
+"chars": 3519,
+"lido": false,
+"achados": []
+},
+"Respira/mvp7-interativo.html": {
+"chars": 94,
+"lido": false,
+"achados": []
+},
+"Respira/mvp7.html": {
+"chars": 2712,
+"lido": false,
+"achados": []
+},
+"Respira/mvp8-interativo.html": {
+"chars": 94,
+"lido": false,
+"achados": []
+},
+"Respira/mvp8.html": {
+"chars": 3207,
+"lido": false,
+"achados": []
+},
+"Respira/mvp9-interativo.html": {
+"chars": 94,
+"lido": false,
+"achados": []
+},
+"Respira/mvp9.html": {
+"chars": 2276,
+"lido": false,
+"achados": []
+},
+"Respira/respira-ocupacional-01-profissao-sinal-vital.html": {
+"chars": 2600,
+"lido": false,
+"achados": []
+},
+"Respira/respira-ocupacional-02-poeiras-minerais.html": {
+"chars": 2557,
+"lido": false,
+"achados": []
+},
+"Respira/respira-ocupacional-03-rural-biomassa.html": {
+"chars": 2610,
+"lido": false,
+"achados": []
+},
+"Respira/respira-ocupacional-04-asma-ocupacional.html": {
+"chars": 2729,
+"lido": false,
+"achados": []
+},
+"Respira/respira-ocupacional-05-silicose-jateamento.html": {
+"chars": 2778,
+"lido": false,
+"achados": []
+},
+"Respira/respira-ocupacional-06-dpoc-biomassa.html": {
+"chars": 2586,
+"lido": false,
+"achados": []
+},
+"Respira/respira-ocupacional-exploracao.html": {
+"chars": 1893,
+"lido": false,
+"achados": []
+},
+"Respira/respira-ponte-01-volumes-capacidades.html": {
+"chars": 3319,
+"lido": false,
+"achados": []
+},
+"Respira/respira-ponte-02-espirometria.html": {
+"chars": 2704,
+"lido": false,
+"achados": []
+},
+"Respira/respira-ponte-03-padroes.html": {
+"chars": 2569,
+"lido": false,
+"achados": []
+},
+"Respira/respira-ponte-04-dlco.html": {
+"chars": 2690,
+"lido": false,
+"achados": []
+},
+"Respira/ventila.html": {
+"chars": 7714,
+"lido": false,
+"achados": []
+},
+"Respira/ventila0.html": {
+"chars": 4068,
+"lido": false,
+"achados": []
+},
+"Respira/ventila1.html": {
+"chars": 4275,
+"lido": false,
+"achados": []
+},
+"Respira/ventila10.html": {
+"chars": 5418,
+"lido": false,
+"achados": []
+},
+"Respira/ventila11.html": {
+"chars": 4177,
+"lido": false,
+"achados": []
+},
+"Respira/ventila12.html": {
+"chars": 4238,
+"lido": false,
+"achados": []
+},
+"Respira/ventila13.html": {
+"chars": 6307,
+"lido": false,
+"achados": []
+},
+"Respira/ventila14.html": {
+"chars": 4851,
+"lido": false,
+"achados": []
+},
+"Respira/ventila15.html": {
+"chars": 12015,
+"lido": false,
+"achados": []
+},
+"Respira/ventila16.html": {
+"chars": 1983,
+"lido": false,
+"achados": []
+},
+"Respira/ventila17.html": {
+"chars": 3114,
+"lido": false,
+"achados": []
+},
+"Respira/ventila18.html": {
+"chars": 3121,
+"lido": false,
+"achados": []
+},
+"Respira/ventila19.html": {
+"chars": 3343,
+"lido": false,
+"achados": []
+},
+"Respira/ventila2.html": {
+"chars": 4662,
+"lido": false,
+"achados": []
+},
+"Respira/ventila20.html": {
+"chars": 3864,
+"lido": false,
+"achados": []
+},
+"Respira/ventila21.html": {
+"chars": 2786,
+"lido": false,
+"achados": []
+},
+"Respira/ventila22.html": {
+"chars": 2740,
+"lido": false,
+"achados": []
+},
+"Respira/ventila23.html": {
+"chars": 3589,
+"lido": false,
+"achados": []
+},
+"Respira/ventila24.html": {
+"chars": 3234,
+"lido": false,
+"achados": []
+},
+"Respira/ventila25.html": {
+"chars": 3622,
+"lido": false,
+"achados": []
+},
+"Respira/ventila26.html": {
+"chars": 3099,
+"lido": false,
+"achados": []
+},
+"Respira/ventila27.html": {
+"chars": 3216,
+"lido": false,
+"achados": []
+},
+"Respira/ventila28.html": {
+"chars": 3454,
+"lido": false,
+"achados": []
+},
+"Respira/ventila29.html": {
+"chars": 3348,
+"lido": false,
+"achados": []
+},
+"Respira/ventila3.html": {
+"chars": 4884,
+"lido": false,
+"achados": []
+},
+"Respira/ventila4.html": {
+"chars": 4426,
+"lido": false,
+"achados": []
+},
+"Respira/ventila5.html": {
+"chars": 4997,
+"lido": false,
+"achados": []
+},
+"Respira/ventila6.html": {
+"chars": 5150,
+"lido": false,
+"achados": []
+},
+"Respira/ventila7.html": {
+"chars": 4206,
+"lido": false,
+"achados": []
+},
+"Respira/ventila8.html": {
+"chars": 4995,
+"lido": false,
+"achados": []
+},
+"Respira/ventila9.html": {
+"chars": 4521,
+"lido": false,
+"achados": []
+},
+"Respira/modules/respira-01-mecanica.html": {
+"chars": 118,
+"lido": false,
+"achados": []
+},
+"Respira/modules/respira-02-oxigenacao.html": {
+"chars": 96,
+"lido": false,
+"achados": []
+},
+"Respira/modules/respira-03-vq-shunt-espaco-morto.html": {
+"chars": 126,
+"lido": false,
+"achados": []
+},
+"Respira/modules/respira-04-gasometria.html": {
+"chars": 96,
+"lido": false,
+"achados": []
+},
+"Respira/modules/respira-05-arquitetura-pulmonar.html": {
+"chars": 116,
+"lido": false,
+"achados": []
+},
+"Respira/modules/respira-06-sindromes.html": {
+"chars": 110,
+"lido": false,
+"achados": []
+},
+"Respira/modules/respira-07-terapeutica.html": {
+"chars": 98,
+"lido": false,
+"achados": []
+},
+"Respira/modules/respira-08-oxigenio-suporte-nao-invasivo.html": {
+"chars": 138,
+"lido": false,
+"achados": []
+},
+"Respira/modules/respira-09-ventilacao-mecanica-fundamentos.html": {
+"chars": 142,
+"lido": false,
+"achados": []
+},
+"Respira/modules/respira-10-ventilacao-protetora-desmame.html": {
+"chars": 136,
+"lido": false,
+"achados": []
+},
+"Choca/choca.html": {
+"chars": 1674,
+"lido": false,
+"achados": []
+},
+"Choca/index.html": {
+"chars": 790,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde.html": {
+"chars": 1550,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde0.html": {
+"chars": 8044,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde1.html": {
+"chars": 6515,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde10.html": {
+"chars": 7441,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde11.html": {
+"chars": 7027,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde12.html": {
+"chars": 7239,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde13.html": {
+"chars": 6262,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde14.html": {
+"chars": 7392,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde15.html": {
+"chars": 6139,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde16.html": {
+"chars": 7580,
+"lido": "texto+questoes",
+"achados": []
+},
+"Choca/perfunde17.html": {
+"chars": 6225,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde18.html": {
+"chars": 7176,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde19.html": {
+"chars": 6301,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde2.html": {
+"chars": 6215,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde20.html": {
+"chars": 7328,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde21.html": {
+"chars": 9400,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde22.html": {
+"chars": 8621,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde23.html": {
+"chars": 7680,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde24.html": {
+"chars": 10339,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde25.html": {
+"chars": 9259,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde26.html": {
+"chars": 9227,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde27.html": {
+"chars": 9135,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde28.html": {
+"chars": 12020,
+"lido": "texto+questoes",
+"achados": []
+},
+"Choca/perfunde28a.html": {
+"chars": 3156,
+"lido": "texto+questoes",
+"achados": []
+},
+"Choca/perfunde28b.html": {
+"chars": 3410,
+"lido": "texto+questoes",
+"achados": []
+},
+"Choca/perfunde28c.html": {
+"chars": 3270,
+"lido": "texto+questoes",
+"achados": []
+},
+"Choca/perfunde28d.html": {
+"chars": 3511,
+"lido": "texto+questoes",
+"achados": []
+},
+"Choca/perfunde28e.html": {
+"chars": 3648,
+"lido": "texto+questoes",
+"achados": []
+},
+"Choca/perfunde28f.html": {
+"chars": 3959,
+"lido": "texto+questoes",
+"achados": []
+},
+"Choca/perfunde28g.html": {
+"chars": 3813,
+"lido": "texto+questoes",
+"achados": []
+},
+"Choca/perfunde28h.html": {
+"chars": 3246,
+"lido": "texto+questoes",
+"achados": []
+},
+"Choca/perfunde29.html": {
+"chars": 4918,
+"lido": "texto+questoes",
+"achados": []
+},
+"Choca/perfunde3.html": {
+"chars": 5941,
+"lido": "texto+questoes",
+"achados": []
+},
+"Choca/perfunde30.html": {
+"chars": 4329,
+"lido": "texto+questoes",
+"achados": []
+},
+"Choca/perfunde4.html": {
+"chars": 6229,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde5.html": {
+"chars": 6223,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde6.html": {
+"chars": 6729,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde7.html": {
+"chars": 6271,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde8.html": {
+"chars": 6467,
+"lido": false,
+"achados": []
+},
+"Choca/perfunde9.html": {
+"chars": 6272,
+"lido": false,
+"achados": []
+},
+"Filtra/dialisa.html": {
+"chars": 2013,
+"lido": "texto",
+"achados": []
+},
+"Filtra/filtra.html": {
+"chars": 1984,
+"lido": "texto",
+"achados": []
+},
+"Filtra/filtra0.html": {
+"chars": 16456,
+"lido": "texto+questoes",
+"achados": [
+"títulos diziam 5 atos/9 perguntas, há 8 e 15 (corrigido)",
+"questão: hipoNa AGUDA com convulsão → 'NaCl 3% com limite ≤6–8/dia'; o M10 ensina que na aguda o limite não é o problema"
+]
+},
+"Filtra/filtra1.html": {
+"chars": 15661,
+"lido": "texto+questoes",
+"achados": [
+"título dizia 5 atos, há 8 (corrigido)"
+]
+},
+"Filtra/filtra10.html": {
+"chars": 14551,
+"lido": "texto+questoes",
+"achados": [
+"hiperNa cronica usa o mesmo teto 6-8/24h da hipoNa (costuma-se aceitar ate 10-12); discutir",
+"adaptacao cerebral descrita como 'em horas' no conceito e 'horas-dias' na trilha (completa em ~48h)",
+"legenda 'Fig. 7 · O corredor seguro (Fig. 7)' autorreferente",
+"questão do C_H2O<0: explicação diz 'concentra o corpo' — reabsorver água livre concentra a URINA e dilui o corpo"
+]
+},
+"Filtra/filtra11.html": {
+"chars": 9973,
+"lido": "texto+questoes",
+"achados": [
+"questão 'Na CAD, o que sobe a caliemia? ⇒ o pH' — na cetoacidose o motor principal é falta de insulina + hipertonicidade; a acidose orgânica desloca pouco K (outra questão do próprio módulo já faz a ressalva)"
+]
+},
+"Filtra/filtra12.html": {
+"chars": 13554,
+"lido": "texto+questoes",
+"achados": [
+"Trilha 2 ainda afirma 'corrige-se... e pseudo-hipocalcemia' sem a ressalva que o conceito novo faz",
+"Trilha 10: pergunta fala em corrigir calcio rapido, resposta fala do produto CaxPO4"
+]
+},
+"Filtra/filtra13.html": {
+"chars": 9228,
+"lido": "texto+questoes",
+"achados": [
+"Ato 7: 'HCO3 20 mantido o resto' mudaria o AG (138-120=18), mas a conta usa AG 30,75; corrigido fixando Cl 91"
+]
+},
+"Filtra/filtra14.html": {
+"chars": 14331,
+"lido": "texto+questoes",
+"achados": []
+},
+"Filtra/filtra15.html": {
+"chars": 8961,
+"lido": "texto+questoes",
+"achados": [
+"padrao: prancha nova e cautelosa (FENa nao confirma), mas Trilha 3/5/9 e Atos 4-5 seguem categoricos ('pre-renal confirmada', '<1% = pre-renal'); mesmo padrao em M9 e M12"
+]
+},
+"Filtra/filtra16.html": {
+"chars": 14383,
+"lido": "texto+questoes",
+"achados": [
+"NIA 'cursa com eosinofilúria' (2 questões): eosinofilúria tem baixa sensibilidade/especificidade e saiu das recomendações"
+]
+},
+"Filtra/filtra17.html": {
+"chars": 9691,
+"lido": "texto+questoes",
+"achados": [
+"torasemida '≈2–4×' aqui vs '≈2×' no M6: uniformizar"
+]
+},
+"Filtra/filtra18.html": {
+"chars": 12733,
+"lido": "texto+questoes",
+"achados": [
+"ARM nao reduz aldosterona, bloqueia o receptor (corrigido)",
+"caso: DRC estagio 3 com Hb 8, PO4 6,5 e PTH 700 e calcimimetico — quadro e conduta de G4-5/dialise; discutir",
+"losartana 50–100 aqui vs 25–100 no M2"
+]
+},
+"Filtra/filtra19.html": {
+"chars": 8893,
+"lido": "texto+questoes",
+"achados": []
+},
+"Filtra/filtra2.html": {
+"chars": 14477,
+"lido": "texto+questoes",
+"achados": [
+"ERO2 cortical: Fig. 9 diz ~18%, Trilha 10 diz ~8%",
+"Ato 5 'diálise se K>6' é mais categórico que o M36 (refratariedade)",
+"doses sem 'confira o protocolo'"
+]
+},
+"Filtra/filtra20.html": {
+"chars": 12405,
+"lido": "texto+questoes",
+"achados": []
+},
+"Filtra/filtra21.html": {
+"chars": 13029,
+"lido": "texto+questoes",
+"achados": []
+},
+"Filtra/filtra22.html": {
+"chars": 11324,
+"lido": "texto+questoes",
+"achados": []
+},
+"Filtra/filtra23.html": {
+"chars": 11498,
+"lido": "texto+questoes",
+"achados": [
+"UF rate de 1000 mL/h (≈14 mL/kg/h em 70 kg) tratada como 'segura num paciente normal' e refilling basal 1300 mL/h; não cita o limiar de 10–13 mL/kg/h associado a mortalidade — discutir"
+]
+},
+"Filtra/filtra24.html": {
+"chars": 11974,
+"lido": "texto+questoes",
+"achados": [
+"Ato 4: '5 kg em 5–6 h → ~9 mL/kg/h' — em 75 kg dá 13,3 a 11,1; corrigido para '6 h → ~11', coerente com a questão e o Lab do próprio módulo"
+]
+},
+"Filtra/filtra25.html": {
+"chars": 11973,
+"lido": "texto+questoes",
+"achados": [
+"INCONSISTÊNCIA ENTRE MÓDULOS: 1ª sessão urêmica com alvo Kt/V ~0,9 (URR ~59%), mas o M34 ensina queda de ureia <30–40% (Kt/V ~0,4–0,5). O alvo 0,9 está no motor; não alterei"
+]
+},
+"Filtra/filtra26.html": {
+"chars": 10615,
+"lido": "texto+questoes",
+"achados": [
+"Daugirdas: os coeficientes 0,6/+0,03 são do acesso ARTERIOVENOSO; o texto dizia 'acesso venoso' (venoso é 0,47/+0,02) — corrigido em 2 lugares"
+]
+},
+"Filtra/filtra27.html": {
+"chars": 11952,
+"lido": "texto+questoes",
+"achados": []
+},
+"Filtra/filtra28.html": {
+"chars": 10641,
+"lido": "texto+questoes",
+"achados": [
+"título dizia 5 atos, há 6 (corrigido)"
+]
+},
+"Filtra/filtra29.html": {
+"chars": 13202,
+"lido": "texto+questoes",
+"achados": [
+"HNF no circuito com alvo TTPa 1,5–2× (faixa terapêutica sistêmica); em TRRC costuma-se dose baixa, TTPa ~1–1,4×; discutir",
+"Trilha 1: 'o sangue corre parado e lento' (redação)",
+"acúmulo de citrato: falta a acidose metabólica de AG alto como pista",
+"o Lab emite 'Anticoagulação recomendada' a partir de risco do paciente — é o ponto do braço mais perto da fronteira SaMD"
+]
+},
+"Filtra/filtra3.html": {
+"chars": 12019,
+"lido": "texto+questoes",
+"achados": [
+"o albumina -> a albumina, 7 ocorrências (corrigido)",
+"BUG DE MOTOR: Lab mostra TFG 213 mL/min no estado normal (Kf 12,5 x NFP 17); o teste test3.node.js consagra 'TFG ~212'. M1 usa Kf 7,5. Não alterei: mexe em motor+teste"
+]
+},
+"Filtra/filtra30.html": {
+"chars": 9954,
+"lido": "texto+questoes",
+"achados": []
+},
+"Filtra/filtra31.html": {
+"chars": 12461,
+"lido": "texto+questoes",
+"achados": [
+"INCONSISTÊNCIA ENTRE MÓDULOS: teto de refilling ~400 mL/h aqui; ~12 mL/kg/h (≈850 mL/h) no M24; 1300 mL/h no Lab do M23"
+]
+},
+"Filtra/filtra32.html": {
+"chars": 9977,
+"lido": "texto+questoes",
+"achados": []
+},
+"Filtra/filtra33.html": {
+"chars": 12967,
+"lido": "texto+questoes",
+"achados": [
+"salicilato: 'na acidemia há mais fração livre → mais removível' — a acidemia aumenta a forma NÃO-IONIZADA (que entra no SNC/tecidos); a fração livre de proteína sobe por saturação da ligação em nível tóxico, não pelo pH. Mecanismo a corrigir em Fig. 5, Ato 2 e Trilha 5",
+"o Lab emite 'Indicação de HD' a partir de nível e gravidade digitados — fronteira SaMD"
+]
+},
+"Filtra/filtra34.html": {
+"chars": 11456,
+"lido": "texto+questoes",
+"achados": []
+},
+"Filtra/filtra35.html": {
+"chars": 13540,
+"lido": "texto+questoes",
+"achados": []
+},
+"Filtra/filtra36.html": {
+"chars": 12355,
+"lido": "texto+questoes",
+"achados": []
+},
+"Filtra/filtra37.html": {
+"chars": 13095,
+"lido": "texto+questoes",
+"achados": [
+"PVC descrita como pressão 'a montante' do rim em 4 lugares (inclui uma alternativa correta); a veia fica a JUSANTE — corrigido",
+"refilling do Lab 300 mL/h (4º valor diferente no braço)"
+]
+},
+"Filtra/filtra38.html": {
+"chars": 13329,
+"lido": "texto+questoes",
+"achados": [
+"o Lab recebe PAM, K, HCO3, ureia, peso e devolve 'Modalidade recomendada', 'Prescrição da dose', 'UF rate' e 'Anticoagulação' — é exatamente o roteamento estado→conduta→dose que o SAFETY §11.2 do Choca proíbe; no Filtra o CLAUDE.md §8 abre o escopo. Decisão do autor, mas as duas regras convivem no mesmo site"
+]
+},
+"Filtra/filtra39.html": {
+"chars": 12853,
+"lido": "texto+questoes",
+"achados": [
+"exame 100 e 6 casos dinâmicos lidos por inteiro",
+"caso CAD: 'K ≤ 5,2 repõe junto com a insulina' — M11 (já corrigido) usa < 5,0 do consenso 2024; uniformizado",
+"Q5: hiponatremia da hiperglicemia rotulada 'translocacional (pseudo)' — pseudo-hiponatremia é artefato (lipídio/proteína); aqui é hipertônica verdadeira",
+"Q97: gabarito 'perfusão renal = DC × pressão (Guyton)' não é uma relação válida",
+"Q89: acúmulo de citrato descrito como 'alcalose/gap'; o acúmulo dá ACIDOSE de AG alto (a alcalose é da sobrecarga metabolizada)"
+]
+},
+"Filtra/filtra4.html": {
+"chars": 10580,
+"lido": "texto+questoes",
+"achados": []
+},
+"Filtra/filtra5.html": {
+"chars": 11744,
+"lido": "texto+questoes",
+"achados": [
+"Ato 4: 'dobramos para 25 mg' (10→25 não é dobro)"
+]
+},
+"Filtra/filtra6.html": {
+"chars": 10943,
+"lido": "texto+questoes",
+"achados": []
+},
+"Filtra/filtra7.html": {
+"chars": 10881,
+"lido": "texto+questoes",
+"achados": [
+"mnemônico 'hiper-tudo, exceto Ca' contradiz a Fig. 9 e a própria explicação da questão (HiperCa) — corrigido",
+"Ato 6 ainda explica a retenção de Ca só pelo NCX, contra a prancha nova"
+]
+},
+"Filtra/filtra8.html": {
+"chars": 10559,
+"lido": "texto+questoes",
+"achados": []
+},
+"Filtra/filtra9.html": {
+"chars": 10070,
+"lido": "texto+questoes",
+"achados": [
+"Trilha 11 e Ato 8 tratam nefrotica como subenchimento; prancha nova diz que pode ser retencao primaria (corrigido)",
+"2 questões têm como gabarito 'ICC/cirrose/nefrótica compartilham VCE baixo (subenchimento)', contra a prancha nova do próprio módulo — não alterei gabarito; decidir"
+]
+},
+"Filtra/index.html": {
+"chars": 960,
+"lido": "texto",
+"achados": [
+"hub dizia 'M0–M2 disponíveis' e Dialisa 'em construção'; os 40 módulos existem (corrigido)"
+]
+},
+"CAD/index.html": {
+"chars": 1429,
+"lido": false,
+"achados": []
+},
+"CAD/app/index.html": {
+"chars": 6468,
+"lido": false,
+"achados": []
+},
+"CAD/tratado/index.html": {
+"chars": 326395,
+"lido": false,
+"achados": []
+},
+"CAD/painel/index.html": {
+"chars": 2171,
+"lido": false,
+"achados": []
+},
+"CAD/VALIDATION/decisao/decisao-unica-fase0.html": {
+"chars": 1562,
+"lido": false,
+"achados": []
+},
+"CAD/perfis/index.html": {
+"chars": 1013,
+"lido": false,
+"achados": []
+}
+}

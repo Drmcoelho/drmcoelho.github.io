@@ -13,8 +13,22 @@ Cada pasta tem só os arquivos alterados, no mesmo caminho do repositório.
 - Quizzes: 1.777 questões com a posição da resposta redistribuída. Texto das alternativas e gabaritos inalterados.
 - Portal: versão da prévia.
 
+- Perfunde 28/28H/30: diluição por ampola com volume FINAL (nora: 4 ampolas + SG 5% 234 mL = 250 mL); tabelas em cartões no celular.
+- Perfunde 28/28H: leitura inversa (mL/h → dose), links diretos `#calculadora`, `#diluicoes`, `#farmacologia`; QR codes em `qr/`.
+- Perfunde 28/28H: faixa usual da noradrenalina 0,01–0,5 (acima: dose alta); ajuste renal da milrinona; aviso base × sal (8 mg de hemitartarato = 4 mg de base).
+- Perfunde 28/29/30: milrinona sem alegação de "menos arritmia" (DOREMI); noradrenalina no cardiogênico hipotenso (ressalva, gabarito intacto); M16 e M3 com nota de limite do modelo; textos de bastidor retirados (28C, 29).
+- Filtra/Dialisa: leitura completa dos 40 módulos. Correções objetivas em M0, M1, M3, M7, M9, M13, M18, M24, M26, M28, M37, M39 e no hub. Lista em `FILTRA-achados.md`.
+
+## Como reproduzir
+`scripts/fix.py` (faz `git checkout` dos três clones) e depois `fix2.py` … `fix6.py`, nessa ordem.
+
+## Cobertura da leitura
+`cobertura.json`: um registro por arquivo (lido ou não, e os achados). Hoje: 56 de 166.
+
 ## Em aberto
-- Alternativa certa é a mais longa: Respira 1–5 e 7–10 (base) 96%, Ventila 86%, Filtra/Dialisa 79%.
+- Alternativa certa é a mais longa: Respira 90%, Filtra/Dialisa 85%, Perfunde 64%. Posição da resposta está equilibrada em todos.
+- Filtra/Dialisa: pendências que dependem do autor (motor do M3, 1ª sessão M25×M34, refilling, gabaritos do M9, fronteira SaMD dos Labs) em `FILTRA-achados.md`.
+- Perfunde e Ventila: pendências em `ACHADOS-2.md`.
 - CAD, tratado: os 236 gabaritos das lâminas são "A".
 - CAD, `canon/policy.json`: limiar de HHS 320 aplicado à osmolalidade efetiva; conferir com a Figura 2 do consenso de 2024.
 - Ventila 17–29: retorno do quiz usa a mesma frase final em todas as questões.

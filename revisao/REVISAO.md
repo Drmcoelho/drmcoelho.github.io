@@ -21,11 +21,13 @@ Cada pasta tem só os arquivos alterados, no mesmo caminho do repositório.
 
 - **Ventila (fix7)**: curvas de pressão do V5 que não desenhavam; driving do caso do V5 (27 → 24); TracMan no V13 (dois terços → ≈55%); gabarito de V17–V29 redistribuído por A–D; contagens do índice. Detalhe em `VENTILA-achados.md`.
 
+- **Perfunde 0–27 (fix8)**: conta do caso do M10 (PA real 112/78 → 102/68) e do M9 (RVS 1500 → 1600); Adair → Gordon-Huxley-Julian no M6; 'prop/propõe a MAP' → 'escora'; rótulos e arquivos de bastidor removidos. Detalhe em `PERFUNDE-achados.md`.
+
 ## Como reproduzir
-`scripts/fix.py` (faz `git checkout` dos três clones) e depois `fix2.py` … `fix7.py`, nessa ordem.
+`scripts/fix.py` (faz `git checkout` dos três clones) e depois `fix2.py` … `fix8.py`, nessa ordem.
 
 ## Cobertura da leitura
-`cobertura.json`: um registro por arquivo (lido ou não, e os achados). Hoje: 87 de 166 (Filtra · Dialisa e Ventila completos).
+`cobertura.json`: um registro por arquivo (lido ou não, e os achados). Hoje: 116 de 166 (Filtra · Dialisa, Ventila e Perfunde · Choca completos).
 
 ## Em aberto
 - Alternativa certa é a mais longa: Respira 90%, Filtra/Dialisa 85%, Perfunde 64%. Posição da resposta está equilibrada em todos.

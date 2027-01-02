@@ -459,122 +459,154 @@
 },
 "Choca/choca.html": {
 "chars": 1674,
-"lido": false,
-"achados": []
+"lido": "texto",
+"achados": [
+"cabeçalho e rodapés ainda dizem 'Hexápode de medicina crítica' (o site é OCTO)",
+"menu aponta para Alimenta, Metaboliza e Consciência (vazios)",
+"os 8 submódulos 28A–28H não aparecem no índice"
+]
 },
 "Choca/index.html": {
 "chars": 790,
-"lido": false,
-"achados": []
+"lido": "texto",
+"achados": [
+"cabeçalho e rodapés ainda dizem 'Hexápode de medicina crítica' (o site é OCTO)",
+"menu aponta para Alimenta, Metaboliza e Consciência (vazios)"
+]
 },
 "Choca/perfunde.html": {
 "chars": 1550,
-"lido": false,
-"achados": []
+"lido": "texto",
+"achados": [
+"cabeçalho e rodapés ainda dizem 'Hexápode de medicina crítica' (o site é OCTO)",
+"menu aponta para Alimenta, Metaboliza e Consciência (vazios)"
+]
 },
 "Choca/perfunde0.html": {
 "chars": 8044,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"'régua dos outros 28' — há 31 módulos; corrigido",
+"pontes ao braço 1 ainda como texto 'pendente até publicação conjunta' (também em M2, M4, M13): os dois repositórios já estão no ar"
+]
 },
 "Choca/perfunde1.html": {
 "chars": 6515,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Choca/perfunde10.html": {
 "chars": 7441,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"caso: transdutor 13 cm acima subtrai ~10 mmHg, mas o texto dava PA real 112/78 para monitor 92/58 (20 de diferença) — corrigido para ~102/68",
+"rótulos de bastidor '(ponte ativa quando o 9 publicar)' e '(ponte pendente)' em links que já funcionam — removidos"
+]
 },
 "Choca/perfunde11.html": {
 "chars": 7027,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Choca/perfunde12.html": {
 "chars": 7239,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"rótulos '(ponte pendente)' removidos"
+]
 },
 "Choca/perfunde13.html": {
 "chars": 6262,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Choca/perfunde14.html": {
 "chars": 7392,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"'prop a pressão', 'prop a MAP', 'propõe a MAP' (anglicismo) → 'escora' — corrigido em 5 lugares",
+"siglas em inglês misturadas (MAP, SBP, DBP) com PAM/PAS/PAD no mesmo módulo"
+]
 },
 "Choca/perfunde15.html": {
 "chars": 6139,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"aviso de que a Hb inicial da hemorragia aguda pode estar normal fica só na honestidade do modelo (já anotado)"
+]
 },
 "Choca/perfunde16.html": {
 "chars": 7580,
 "lido": "texto+questoes",
-"achados": []
+"achados": [
+"'propõe a MAP/pressão' → 'escora' (3 lugares)"
+]
 },
 "Choca/perfunde17.html": {
 "chars": 6225,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Choca/perfunde18.html": {
 "chars": 7176,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Choca/perfunde19.html": {
 "chars": 6301,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Choca/perfunde2.html": {
 "chars": 6215,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Choca/perfunde20.html": {
 "chars": 7328,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Choca/perfunde21.html": {
 "chars": 9400,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"honestidade citava arquivo interno 'CHOQUE.md §10' — removido",
+"SvO₂ e ScvO₂ usadas como sinônimos no mesmo texto"
+]
 },
 "Choca/perfunde22.html": {
 "chars": 8621,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Choca/perfunde23.html": {
 "chars": 7680,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Choca/perfunde24.html": {
 "chars": 10339,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"siglas em inglês (CVP, PVR) neste módulo; PVC e RVP nos demais"
+]
 },
 "Choca/perfunde25.html": {
 "chars": 9259,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Choca/perfunde26.html": {
 "chars": 9227,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"gíria 'coda na indução'"
+]
 },
 "Choca/perfunde27.html": {
 "chars": 9135,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Choca/perfunde28.html": {
@@ -635,37 +667,46 @@
 "Choca/perfunde30.html": {
 "chars": 4329,
 "lido": "texto+questoes",
-"achados": []
+"achados": [
+"linha 'Especificação: M30_ASSESSMENT_SPEC.md · build/m30/PLAN.md' (bastidor) — removida"
+]
 },
 "Choca/perfunde4.html": {
 "chars": 6229,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Choca/perfunde5.html": {
 "chars": 6223,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Choca/perfunde6.html": {
 "chars": 6729,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"honestidade do modelo atribuía a relação comprimento-tensão do sarcômero a Adair (que é da hemoglobina) — corrigido"
+]
 },
 "Choca/perfunde7.html": {
 "chars": 6271,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"'dos dois elastâncias' — corrigido"
+]
 },
 "Choca/perfunde8.html": {
 "chars": 6467,
-"lido": false,
+"lido": "texto+questoes",
 "achados": []
 },
 "Choca/perfunde9.html": {
 "chars": 6272,
-"lido": false,
-"achados": []
+"lido": "texto+questoes",
+"achados": [
+"caso: paciente frio com DC ~3 e RVS ~1500 não dá PAM 65 (dá 61); 1600 fecha a conta — corrigido",
+"honestidade cita microcirculação como 'módulo 11/12' (é o 12) e a ponte ao M28 diz 'sem dose' (o M28 hoje tem doses)"
+]
 },
 "Filtra/dialisa.html": {
 "chars": 2013,

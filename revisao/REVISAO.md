@@ -23,8 +23,10 @@ Cada pasta tem só os arquivos alterados, no mesmo caminho do repositório.
 
 - **Perfunde 0–27 (fix8)**: conta do caso do M10 (PA real 112/78 → 102/68) e do M9 (RVS 1500 → 1600); Adair → Gordon-Huxley-Julian no M6; 'prop/propõe a MAP' → 'escora'; rótulos e arquivos de bastidor removidos. Detalhe em `PERFUNDE-achados.md`.
 
+- **Decisões do autor (fix9)**: índice do Choca lista 28A–28H; "Hexápode" sai do texto visível de Respira, Choca e Filtra (vira OCTO; ficam as chaves internas, os IDs [HEX-…] das pranchas e o nome do repositório do acervo); siglas do Perfunde em português (MAP→PAM, SBP→PAS, DBP→PAD, CVP→PVC, PVR→RVP, SVR→RVS, CO→DC, SV→VS, EF→FE, IVC→VCI, JVD→turgência jugular); pontes do Perfunde ao Respira viram links.
+
 ## Como reproduzir
-`scripts/fix.py` (faz `git checkout` dos três clones) e depois `fix2.py` … `fix8.py`, nessa ordem.
+`scripts/fix.py` (faz `git checkout` dos três clones) e depois `fix2.py` … `fix9.py`, nessa ordem (`fix9.py` usa `sig.py`).
 
 ## Cobertura da leitura
 `cobertura.json`: um registro por arquivo (lido ou não, e os achados). Hoje: 116 de 166 (Filtra · Dialisa, Ventila e Perfunde · Choca completos).

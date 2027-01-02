@@ -13,10 +13,17 @@ A fisiologia está correta e consistente de ponta a ponta. Os erros são de cont
 - **M0** — "a régua dos outros 28": são 31 módulos.
 - **Bastidor no texto público** — 9 rótulos "(ponte pendente)" / "(ponte ativa quando o 9 publicar)" em links que já funcionam; "declarado em CHOQUE.md §10" no M21; a linha "Especificação: M30_ASSESSMENT_SPEC.md · build/m30/PLAN.md" no M30.
 
-## Para decidir juntos
-- **Pontes ao braço 1** (M0, M2, M4, M13) seguem como texto "pendente até publicação conjunta". Respira e Ventila já estão no ar; dá para transformar em links.
-- **Siglas misturadas**: MAP/SBP/DBP no M14 e CVP/PVR no M24, contra PAM/PAS/PAD/PVC/RVP no resto. SvO₂ e ScvO₂ como sinônimos no M21.
-- **M9** cita a ponte ao M28 como "mecanismo, sem dose"; o M28 hoje tem doses.
-- **M15** — o aviso de que a Hb da hemorragia aguda pode estar normal antes da diluição aparece só na honestidade do modelo.
-- **Índices** — cabeçalhos e todos os rodapés ainda dizem "Hexápode de medicina crítica"; o índice do Choca não lista os submódulos 28A–28H; o menu aponta para três braços vazios.
-- Gíria: "coda na indução" (M26).
+## Decidido pelo autor e aplicado (fix9.py)
+- Índice do Choca passa a listar 28A–28H.
+- "Hexápode" eliminado do texto visível (Respira, Choca, Filtra) → OCTO.
+- Siglas do Perfunde unificadas em português.
+- Pontes ao Respira (M0, M2, M4, M13) viraram links.
+
+## Ainda em aberto
+- SvO₂ e ScvO₂ no M21: são medidas diferentes; não unifiquei.
+- "SI" (índice de choque), Pra, Pes/Ves e Ees/Ea ficaram como notação.
+- "Hexápode" ainda aparece no CAD (3 páginas), no portal, nos IDs [HEX-…] das pranchas e no nome do repositório do acervo.
+- A figura 2 do Filtra M39 é o desenho de seis braços; a legenda agora diz "O OCTO".
+- M9 cita a ponte ao M28 como "mecanismo, sem dose"; o M28 hoje tem doses.
+- M15: aviso sobre a Hb inicial da hemorragia só na honestidade do modelo.
+- Gíria "coda na indução" (M26).
